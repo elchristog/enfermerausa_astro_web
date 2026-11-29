@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 
-const faqs = [
+const faqs: Array<{ question: string; answer: string; extra?: { before: string; linkText: string; linkHref: string; after: string } }> = [
   {
     question: "¿Cuánto cuesta el programa completo?",
     answer: "El acompañamiento completo cuesta $2,870 en el Plan A o $2,520 en el Plan B, en un solo pago. Hay opciones de financiamiento disponibles (Klarna, Affirm, Afterpay o cuotas internas, sujetas a aprobación). Aparte del programa, las tarifas oficiales de las entidades (evaluación de credenciales, examen NCLEX, examen de inglés, traducciones) las pagas tú directamente a cada entidad, a su costo real: nadie te las revende con sobreprecio."
@@ -24,9 +24,23 @@ const faqs = [
   },
   {
     question: "¿Qué pasa si no apruebo el NCLEX o quiero cancelar?",
-    answer: "Si no apruebas, tu acompañamiento no se vence: a diferencia de los programas con plazo fijo de 180 días a 12 meses, el nuestro dura todo el proceso — sigues con tu plan de estudio y tu mentoría hasta aprobar y durante tus primeros 6 meses ya ejerciendo. Ningún acompañamiento puede garantizar la aprobación del examen; depende de tu preparación, y para eso está el programa."
+    answer: "Si no apruebas, tu acompañamiento no se vence: a diferencia de los programas con plazo fijo de 180 días a 12 meses, el nuestro dura todo el proceso — sigues con tu plan de estudio y tu mentoría hasta aprobar y durante tus primeros 6 meses ya ejerciendo. Ningún acompañamiento puede garantizar la aprobación del examen; depende de tu preparación, y para eso está el programa.",
+    extra: {
+      before: "Y si quieres cancelar: tienes 30 días desde tu primer pago para pedir el reembolso completo de lo pagado, tal como establece el contrato de servicios. Pasados esos 30 días no hay reembolso del servicio de acompañamiento, y las tasas que pagaste directamente a terceros (evaluación de credenciales, examen NCLEX, traducciones) se rigen por las políticas de cada entidad. La política completa está en ",
+      linkText: "nuestra página de reembolsos y cancelaciones",
+      linkHref: "/politica-de-reembolsos/",
+      after: "."
+    }
   },
 ];
+
+// Para el schema FAQPage, cada respuesta va completa (los dos párrafos) y en texto plano.
+const faqsSchema = faqs.map((faq) => ({
+  question: faq.question,
+  answer: faq.extra
+    ? `${faq.answer} ${faq.extra.before}${faq.extra.linkText}${faq.extra.after}`
+    : faq.answer
+}));
 
 const siHacemos = [
   {
@@ -80,7 +94,7 @@ const noHacemos = [
   description="Qué hace y qué no hace Enfermera en Estados Unidos: acompañamiento en español para homologar tu título y aprobar el NCLEX-RN. No somos una agencia de reclutamiento: no colocamos enfermeras ni tocamos tu salario."
   canonical="https://enfermerausa.com/que-hacemos-y-que-no-hacemos/"
   type="faq"
-  faqs={faqs}
+  faqs={faqsSchema}
 >
   <div class="py-12 md:py-20 bg-gray-50 border-b border-gray-200">
     <div class="max-w-screen-xl mx-auto px-4 md:px-8">
@@ -156,6 +170,9 @@ const noHacemos = [
           <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
             <h3 class="font-bold text-slate-900 text-lg mb-2">{faq.question}</h3>
             <p class="text-slate-600 text-sm leading-relaxed">{faq.answer}</p>
+            {faq.extra && (
+              <p class="text-slate-600 text-sm leading-relaxed mt-3">{faq.extra.before}<a href={faq.extra.linkHref} class="text-emerald-700 underline">{faq.extra.linkText}</a>{faq.extra.after}</p>
+            )}
           </div>
         ))}
       </div>
