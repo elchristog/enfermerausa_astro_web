@@ -1,0 +1,182 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const faqs = [
+  {
+    question: "¿Cuánto cuesta el programa completo?",
+    answer: "El acompañamiento completo cuesta $2,870 en el Plan A o $2,520 en el Plan B, en un solo pago. Hay opciones de financiamiento disponibles (Klarna, Affirm, Afterpay o cuotas internas, sujetas a aprobación). Aparte del programa, las tarifas oficiales de las entidades (evaluación de credenciales, examen NCLEX, examen de inglés, traducciones) las pagas tú directamente a cada entidad, a su costo real: nadie te las revende con sobreprecio."
+  },
+  {
+    question: "¿La preparación para el NCLEX está incluida o se paga aparte?",
+    answer: "Está incluida en ambos planes: simulacros con tecnología CAT, banco de preguntas en formato NGN, materiales de estudio y plan de estudio guiado. El Plan A añade mentoría NCLEX personalizada 1 a 1 y sesiones de estudio en vivo y de profundización."
+  },
+  {
+    question: "¿Incluye la evaluación de credenciales y las traducciones?",
+    answer: "La gestión sí está incluida: representación ante los entes reguladores, preparación y evaluación de tus documentos y seguimiento de tu caso. Las tarifas oficiales de la evaluación de credenciales y el costo de las traducciones los pagas tú directamente a la entidad y al traductor, sin intermediarios."
+  },
+  {
+    question: "¿Me ayudan a tramitar la licencia en Florida?",
+    answer: "Sí. Te representamos ante la Junta de Enfermería: preparamos y revisamos tu documentación, hacemos seguimiento de la recepción y el estatus de tu solicitud y nos comunicamos directamente con la Junta para destrabar lo que se frene. El servicio sirve para Florida y para cualquier otro estado. La licencia la emite la Junta y su tarifa oficial la pagas directamente."
+  },
+  {
+    question: "¿Tienen hospitales que ofrezcan patrocinio EB-3?",
+    answer: "No somos reclutadores: no tenemos hospitales «propios» ni colocamos enfermeras. Lo que hacemos es darte acceso a vacantes reales con patrocinio de residencia permanente (EB-3), diseñar tu currículum a estándares de EE. UU. y prepararte para las entrevistas. Tú eliges el hospital y el estado, firmas directamente con el empleador y tu salario es 100% tuyo, sin retenciones."
+  },
+  {
+    question: "¿Qué pasa si no apruebo el NCLEX o quiero cancelar?",
+    answer: "Si no apruebas, tu acompañamiento no se vence: a diferencia de los programas con plazo fijo de 180 días a 12 meses, el nuestro dura todo el proceso — sigues con tu plan de estudio y tu mentoría hasta aprobar y durante tus primeros 6 meses ya ejerciendo. Ningún acompañamiento puede garantizar la aprobación del examen; depende de tu preparación, y para eso está el programa."
+  },
+];
+
+const siHacemos = [
+  {
+    title: "Te acompañamos durante todo el proceso, el tiempo que tome",
+    text: "sin fecha de vencimiento: hasta tu llegada a EE. UU. y tus primeros 6 meses ya ejerciendo."
+  },
+  {
+    title: "Preparación NCLEX-RN incluida en el programa:",
+    text: "simulacros con tecnología CAT (como el examen real), banco de preguntas en formato NGN, materiales y plan de estudio guiado; el Plan A añade mentoría NCLEX personalizada 1 a 1 y sesiones de estudio en vivo."
+  },
+  {
+    title: "Inglés en vivo con mentoría",
+    text: "para tu examen de certificación (OET/IELTS)."
+  },
+  {
+    title: "Representación ante los entes reguladores de EE. UU.:",
+    text: "preparamos y evaluamos tus documentos, hacemos seguimiento de tu caso y nos comunicamos con la Junta de Enfermería de tu estado."
+  },
+  {
+    title: "Acompañamiento en tu proceso migratorio",
+    text: "y acceso a vacantes reales con patrocinio de residencia (EB-3), con diseño de tu currículum a estándares de EE. UU. y preparación de entrevistas."
+  },
+  {
+    title: "Costos oficiales sin intermediarios:",
+    text: "las tarifas de las entidades (evaluación de credenciales, examen NCLEX, examen de inglés, traducciones) las pagas tú directamente a cada entidad, a su costo real."
+  },
+];
+
+const noHacemos = [
+  {
+    title: "No reclutamos ni colocamos enfermeras.",
+    text: "No somos una agencia de empleo."
+  },
+  {
+    title: "No te contratamos ni elegimos por ti",
+    text: "el hospital ni el estado donde vas a vivir: tú eliges y firmas directamente con tu empleador."
+  },
+  {
+    title: "No tocamos tu salario.",
+    text: "Ninguna parte de tu sueldo pasa por nosotros, nunca."
+  },
+  {
+    title: "No garantizamos tu licencia, tu visa ni tu aprobación del NCLEX.",
+    text: "Ninguna empresa puede garantizarlas honestamente: dependen de la Junta de tu estado, de las autoridades migratorias y de tu examen. Lo que sí garantizamos es el acompañamiento completo para lograrlas."
+  },
+];
+---
+
+<BaseLayout
+  title="Qué hacemos y qué NO hacemos | Enfermera en Estados Unidos"
+  description="Qué hace y qué no hace Enfermera en Estados Unidos: acompañamiento en español para homologar tu título y aprobar el NCLEX-RN. No somos una agencia de reclutamiento: no colocamos enfermeras ni tocamos tu salario."
+  canonical="https://enfermerausa.com/que-hacemos-y-que-no-hacemos/"
+  type="faq"
+  faqs={faqs}
+>
+  <div class="py-12 md:py-20 bg-gray-50 border-b border-gray-200">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+      <div class="max-w-3xl">
+        <span class="text-emerald-700 font-bold text-xs uppercase tracking-wider bg-emerald-100 px-3 py-1 rounded-full">Transparencia</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mt-4 mb-6">
+          Qué hacemos y qué NO hacemos
+        </h1>
+        <p class="text-lg text-gray-600 leading-relaxed mb-8">
+          Enfermera en Estados Unidos es una empresa de formación y acompañamiento en español para enfermeras graduadas fuera de Estados Unidos que quieren ejercer como Registered Nurse (RN) en EE. UU. No somos una agencia de reclutamiento, y esa diferencia define todo lo demás.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="/sesion-informativa/" class="inline-flex items-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-lg shadow transition-all gap-2">
+            <span>Sesión informativa gratuita</span>
+          </a>
+          <a href="#preguntas-frecuentes" class="inline-flex items-center border-2 border-emerald-600 text-emerald-800 hover:bg-emerald-50 font-bold px-6 py-3 rounded-lg gap-2">
+            <span>Preguntas frecuentes</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-16 bg-white">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <div class="bg-emerald-50 rounded-xl border border-emerald-200 p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">Lo que SÍ hacemos</h2>
+          <ul class="space-y-5">
+            {siHacemos.map((item) => (
+              <li class="flex gap-3">
+                <span class="flex-none w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold mt-0.5">✓</span>
+                <p class="text-gray-700 leading-relaxed"><strong class="text-gray-900">{item.title}</strong> {item.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="bg-slate-50 rounded-xl border border-slate-200 p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900 mb-6">Lo que NO hacemos</h2>
+          <ul class="space-y-5">
+            {noHacemos.map((item) => (
+              <li class="flex gap-3">
+                <span class="flex-none w-6 h-6 rounded-full bg-slate-400 text-white flex items-center justify-center text-sm font-bold mt-0.5">✕</span>
+                <p class="text-gray-700 leading-relaxed"><strong class="text-gray-900">{item.title}</strong> {item.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mt-14 space-y-8">
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Por qué importa</h2>
+          <p class="text-gray-600 leading-relaxed">
+            Las agencias que «no cobran» recuperan su inversión con tu contrato: deciden tu hospital y tu estado por años y, a menudo, retienen parte de tu salario. Con Enfermera en Estados Unidos pagas tu formación una vez y quedas libre: tu licencia, tu empleo y tu salario son tuyos.
+          </p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Verifícalo tú misma</h2>
+          <p class="text-gray-600 leading-relaxed">
+            No nos creas a nosotros: compruébalo. Mira las entrevistas reales de enfermeras que ya hicieron el proceso en nuestro <a href="https://www.youtube.com/@enfermeraenestadosunidos" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline">canal de YouTube</a> y lee las reseñas de clientas en <a href="https://www.trustpilot.com/review/enfermerausa.com" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline">Trustpilot</a> y Google. Todo lo que afirmamos en esta página puedes verificarlo en un clic.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-12 bg-slate-50 border-t border-slate-200" id="preguntas-frecuentes">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+      <h2 class="text-2xl font-bold text-slate-900 mb-6">Preguntas frecuentes</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {faqs.map((faq) => (
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-lg mb-2">{faq.question}</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <section class="py-8 bg-emerald-900 text-white text-center">
+    <div class="max-w-screen-xl mx-auto px-4">
+      <h3 class="text-xl font-bold mb-2">¿Quieres revisar tu caso con este nivel de claridad?</h3>
+      <p class="text-emerald-100 text-sm mb-4">En la sesión informativa gratuita revisamos tu ruta completa, en español y sin compromiso.</p>
+      <a href="/sesion-informativa/" class="inline-block bg-white text-emerald-900 font-bold px-6 py-2.5 rounded-lg shadow hover:bg-emerald-50 transition">
+        Reservar sesión informativa
+      </a>
+      <p class="text-emerald-100 text-xs mt-4">Compara los planes y todo lo que incluyen en <a href="/validar-enfermeria-en-usa/" class="underline text-white">Validar enfermería en USA</a>.</p>
+    </div>
+  </section>
+
+  <div class="max-w-screen-xl mx-auto px-4 my-8">
+    <div class="bg-slate-100 p-4 rounded-lg border border-slate-300 flex items-center gap-4 text-xs text-slate-700">
+      <span class="font-bold text-emerald-800 bg-emerald-100 px-2 py-1 rounded">✓ Información Verificada</span>
+      <span>Publicado por Enfermera en Estados Unidos (fundadora: <a href="/quienes-somos/" class="underline">Alejandra Martínez, RN, BSN, IBCLC</a>). Precios e inclusiones según la página de <a href="/validar-enfermeria-en-usa/" class="underline">planes de acompañamiento</a>.</span>
+    </div>
+  </div>
+</BaseLayout>
