@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import ResultadosPrograma from "@/components/ResultadosPrograma.astro";
 import { trustpilot, ratingEs } from "@/data/trustpilot.mjs";
 import { entrevistas } from "@/data/entrevistas.mjs";
 
@@ -164,6 +165,8 @@ const testimonials = [
       </div>
     </div>
   </section>
+
+  <ResultadosPrograma />
 
   <!-- Accesos rápidos: píldoras que se ajustan bien en móvil -->
   <section class="bg-white pb-12 md:pb-14 border-b border-gray-100" aria-label="Accesos rápidos">
