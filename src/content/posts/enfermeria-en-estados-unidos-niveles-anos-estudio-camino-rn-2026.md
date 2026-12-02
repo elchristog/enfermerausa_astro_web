@@ -1,7 +1,7 @@
 ---
 pubDate: 2026-10-09
 team: "david-lee"
-title: "Cuánto dura la carrera de enfermería en EE.UU. y ruta a RN"
+title: "Enfermería en EE.UU.: niveles, años de estudio y camino a RN"
 description: "Cuántos años se estudia cada nivel (CNA, LPN, RN, APRN) y qué cambia si ya eres enfermera y te formaste en Latinoamérica. Guía 2026."
 image:
   url: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1200&auto=format&fit=crop"
