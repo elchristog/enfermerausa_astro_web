@@ -4,7 +4,7 @@ pubDate: 2026-10-15
 team: "david-lee"
 author: "Alejandra Martínez, RN, BSN, IBCLC"
 authorRole: "Fundadora de Enfermera en Estados Unidos y rnnclex.com"
-title: "Cómo agendar el NCLEX en Pearson VUE: autorización (ATT) y día del examen"
+title: "Cómo agendar el NCLEX en Pearson VUE: ATT y día del examen"
 description: "como agendar nclex pearson vue att: reserva con autorización vigente. Revisa registro, identificación, cambios de cita y qué llevar el día del examen RN."
 image:
   url: "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/c7ab7f57-f0a4-4d8c-a2d7-eb7b809a75d0/featured.jpg"
