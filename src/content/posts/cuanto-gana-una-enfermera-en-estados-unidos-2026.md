@@ -4,7 +4,7 @@ pubDate: 2026-10-12
 team: "david-lee"
 author: "Alejandra Martínez, RN, BSN, IBCLC"
 authorRole: "Fundadora de Enfermera en Estados Unidos y rnnclex.com"
-title: "Cuánto gana una enfermera extranjera en EE.UU.: $97,550 al año (2026)"
+title: "Cuánto gana una enfermera en EE.UU.: $97.550 al año (2026)"
 description: "Una RN gana $97,550 al año ($46.90 por hora) según el BLS, sin escala distinta por ser extranjera. Sueldo por estado y pasos para llegar a la licencia."
 image:
   url: "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/a0def9d7-8362-4157-b458-31525a7548ac/featured.jpg"
