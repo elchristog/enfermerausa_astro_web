@@ -4,7 +4,7 @@ pubDate: 2026-10-12
 team: "david-lee"
 author: "Alejandra Martínez, RN, BSN, IBCLC"
 authorRole: "Fundadora de Enfermera en Estados Unidos y rnnclex.com"
-title: "Enfermera hispana en EE.UU. sin licencia RN: en qué puedes trabajar mientras tanto"
+title: "Enfermera hispana sin licencia RN: qué trabajo puede hacer mientras tanto"
 description: "Trabajar de enfermera en Estados Unidos sin licencia RN no está permitido. Conoce empleos alternativos, sus requisitos y pasos para obtener tu licencia RN."
 image:
   url: "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/5ad991ef-ff46-4d9c-894c-1913a12f7751/featured.jpg"
