@@ -1,8 +1,8 @@
 ---
 pubDate: 2026-11-21
 team: "david-lee"
-title: "Schedule A y enfermeras: qué propuso el Departamento de Trabajo (preguntas frecuentes)"
-description: "El 17-nov-2026 el Departamento de Trabajo propuso eliminar Schedule A. Es una propuesta, no una ley. Qué dice, qué sigue vigente hoy, qué fechas importan y qué hacer mientras tanto."
+title: "Schedule A para enfermeras: qué propone el DOL y qué sigue vigente"
+description: "El 17-nov-2026 el DOL propuso eliminar Schedule A. Es una propuesta, no una ley: qué dice, qué sigue vigente hoy y qué hacer mientras tanto."
 image:
   url: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1200&auto=format&fit=crop"
   alt: "Enfermera en hospital de Estados Unidos"
