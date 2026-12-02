@@ -90,4 +90,23 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
       </div>
     </div>
   </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alejandra Martínez",
+    "jobTitle": "RN, BSN, IBCLC",
+    "url": "https://enfermerausa.com/quienes-somos/",
+    "worksFor": [
+      { "@type": "Organization", "name": "Enfermera en Estados Unidos", "url": "https://enfermerausa.com" },
+      { "@type": "Organization", "name": "rnnclex.com", "url": "https://rnnclex.com" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/enfermeraenestadosunidos",
+      "https://www.facebook.com/enfermeraenestadosunidosusa",
+      "https://www.youtube.com/@enfermeraenestadosunidos",
+      "https://www.tiktok.com/@enfermeraenestadosunidos"
+    ]
+  })} />
+
 </BaseLayout>
