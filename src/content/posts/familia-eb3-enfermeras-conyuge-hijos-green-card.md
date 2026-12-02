@@ -1,8 +1,8 @@
 ---
 pubDate: 2026-11-22
 team: "david-lee"
-title: "¿Puede mi familia venir conmigo con la visa EB-3 de enfermera?"
-description: "Según USCIS, tu cónyuge y tus hijos solteros menores de 21 años pueden ser elegibles para la residencia junto contigo o después. Qué depende de qué y qué confirmar."
+title: "¿Puede mi familia venir conmigo con la visa EB-3?"
+description: "Tu cónyuge e hijos solteros menores de 21 pueden pedir residencia con tu EB-3 según USCIS: cómo funciona, cuándo y qué confirmar antes de aplicar."
 image:
   url: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1200&auto=format&fit=crop"
   alt: "Enfermera hispanohablante con documentos de inmigración"
