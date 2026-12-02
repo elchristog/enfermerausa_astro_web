@@ -201,7 +201,7 @@ Enfermera en Estados Unidos ofrece acompañamiento en español para homologació
 
 ## Guía relacionada
 
-- [Cuánto gana una enfermera en Estados Unidos en 2026](https://enfermerausa.com/blog/posts/cuanto-gana-una-enfermera-en-estados-unidos-2026)
+- [Cuánto gana una enfermera en Estados Unidos en 2026](https://enfermerausa.com/blog/posts/cuanto-gana-una-enfermera-en-estados-unidos-2026/)
 
 Reserva la sesión informativa gratuita de Enfermera en Estados Unidos y lleva tus preguntas sobre homologación, NCLEX-RN, visa y empleo. Empieza por identificar tu siguiente requisito, no por acumular trámites.
 
