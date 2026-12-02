@@ -4,8 +4,8 @@ pubDate: 2026-10-12
 team: "david-lee"
 author: "Alejandra Martínez, RN, BSN, IBCLC"
 authorRole: "Fundadora de Enfermera en Estados Unidos y rnnclex.com"
-title: "De CNA a RN con título extranjero: la ruta en pasos"
-description: "De CNA a RN con título extranjero: homologación, NCLEX-RN, licencia y visa, una etapa a la vez. Mira qué cambia en cada paso y prepárate para el siguiente."
+title: "De CNA a RN con título extranjero: ruta y plazos reales"
+description: "De CNA a RN con título extranjero: homologación, NCLEX-RN, licencia y visa, etapa por etapa, con lo que cambia en cada paso."
 image:
   url: "https://gwvckixiegkllthleuyt.supabase.co/storage/v1/object/public/workspace-article-images-public/85d43f90-ef54-4236-8ec9-feb7ce99d22c/featured.jpg"
   alt: "De CNA a RN con título extranjero: la ruta paso a paso"
