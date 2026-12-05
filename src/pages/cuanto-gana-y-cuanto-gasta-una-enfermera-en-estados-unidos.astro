@@ -1,0 +1,86 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+const faqs = [
+  {
+    question: "¿Cuánto gana al mes una enfermera registrada en Estados Unidos?",
+    answer: "La mediana nacional del BLS (mayo 2025) para una enfermera registrada es de $46.90 por hora y $97,550 al año, unos $8,129 brutos al mes con 2,080 horas anuales. Con 36 horas semanales (turnos de 12 horas, tres días) son unos $87,797 al año, cerca de $7,316 brutos al mes. El neto es menor y depende del estado, los impuestos y los descuentos.",
+  },
+  {
+    question: "¿El sueldo bruto es lo que llega a mi cuenta?",
+    answer: "No. Del bruto salen impuestos federales, seguro social y Medicare (FICA), impuestos del estado si existen y descuentos como el seguro de salud. Por eso dos enfermeras con el mismo sueldo por hora pueden recibir montos distintos. En nuestra guía de salarios explicamos el método del cálculo.",
+  },
+  {
+    question: "¿Por qué el sueldo mensual cambia tanto entre enfermeras?",
+    answer: "Depende de las horas que trabajes (tiempo completo, medio tiempo o PRN, que es por demanda), del estado, la especialidad, el empleador y las horas extra. El promedio nacional es solo una referencia.",
+  },
+  {
+    question: "¿Puedo ejercer como enfermera con mi título extranjero?",
+    answer: "Sí es posible, pero no sin pasos previos: evaluación de credenciales, examen NCLEX-RN y licencia del estado, y VisaScreen si necesitas visa de trabajo. Ningún sitio puede garantizar el resultado: lo deciden las juntas y USCIS.",
+  },
+];
+const sections = [
+  {
+    h2: "Cuánto se gana: la referencia oficial",
+    paragraphs: [
+      "La fuente pública más usada es el <a href=\"https://www.bls.gov/oes/current/oes291141.htm\" target=\"_blank\" rel=\"noopener\" class=\"text-emerald-700 underline\">Bureau of Labor Statistics (BLS)</a>. Para una enfermera registrada (RN), en mayo de 2025, la mediana nacional fue de <strong>$46.90 por hora y $97,550 al año</strong>. Mediana significa que la mitad de las enfermeras gana más y la otra mitad, menos.",
+    ],
+    bullets: [
+      "Bruto mensual con 2,080 horas al año: unos <strong>$8,129</strong>.",
+      "Bruto mensual con 36 horas a la semana (tres turnos de 12 horas): unos <strong>$7,316</strong> ($46.90 × 36 × 52 ÷ 12).",
+      "Es dinero bruto: antes de impuestos y descuentos.",
+    ],
+    note: "Cálculos propios sobre la mediana del BLS (mayo 2025). No es una promesa de sueldo: tu cifra depende de estado, especialidad y empleador.",
+  },
+  {
+    h2: "Cuánto llega a tu cuenta",
+    paragraphs: [
+      "Del bruto se descuentan impuesto federal, FICA (seguro social y Medicare), impuesto estatal si tu estado lo cobra (Texas y Florida no cobran impuesto estatal sobre el ingreso) y lo que elijas en beneficios, como el seguro de salud. El monto neto exacto lo calcula tu empleador con tu situación familiar. Para ver el método y un ejemplo, mira la <a href=\"/salarios-de-enfermeros-en-estados-unidos/\" class=\"text-emerald-700 underline\">guía de salarios por estado</a>.",
+    ],
+  },
+  {
+    h2: "Cuánto gastas: arma tu propio presupuesto",
+    paragraphs: [
+      "Los gastos no se pueden copiar de otra persona: cambian mucho por ciudad y por familia. Para hacer una estimación realista, anota estos rubros con precios de la zona donde quieres vivir:",
+    ],
+    bullets: [
+      "Vivienda: renta o préstamo hipotecario. Suele ser el gasto más grande.",
+      "Comida, servicios (luz, agua, internet, teléfono).",
+      "Transporte: gasolina y seguro del carro, o transporte público.",
+      "Seguro de salud si tu empleador no lo cubre completo.",
+      "Ocio y compras personales.",
+      "Ahorro y envío de dinero a la familia, si aplica.",
+    ],
+    note: "Una referencia de contexto: compartir gastos con otra persona del hogar hace el presupuesto más estable, y un contrato por demanda (PRN) da ingresos más variables que uno de tiempo completo.",
+  },
+  {
+    h2: "Lo que hay que hacer antes de cobrar ese sueldo",
+    steps: [
+      "Evaluar tu título con un organismo que acepte la junta del estado (por ejemplo, el informe CES Professional de TruMerit).",
+      "Obtener la autorización de la junta y aprobar el NCLEX-RN.",
+      "Conseguir la licencia del estado.",
+      "Si necesitas visa de trabajo, el VisaScreen y el trámite migratorio con un empleador que te patrocine.",
+    ],
+    paragraphs: [
+      "El detalle y las tarifas oficiales están en nuestras guías por país, por ejemplo <a href=\"/enfermeras-de-colombia-en-estados-unidos/\" class=\"text-emerald-700 underline\">Colombia</a>, <a href=\"/enfermeras-de-mexico-en-estados-unidos/\" class=\"text-emerald-700 underline\">México</a> o <a href=\"/enfermeras-de-peru-en-estados-unidos/\" class=\"text-emerald-700 underline\">Perú</a>.",
+    ],
+  },
+];
+const related = [
+  { href: "/salarios-de-enfermeros-en-estados-unidos/", label: "Cuánto gana una enfermera en Estados Unidos, por estado" },
+  { href: "/evaluacion-y-homologacion-de-titulo-enfermeria-usa/", label: "Evaluación y homologación del título de enfermería" },
+  { href: "/que-hacemos-y-que-no-hacemos/", label: "Qué hacemos y qué no hacemos" },
+];
+---
+<VideoMirror
+  slug="cuanto-gana-y-cuanto-gasta-una-enfermera-en-estados-unidos"
+  title="Cuánto gana y cuánto gasta una enfermera en EE.UU."
+  description="Sueldo mensual de una enfermera registrada en Estados Unidos con datos del BLS (mayo 2025), qué se descuenta y cómo armar tu presupuesto de gastos. Sin promesas."
+  h1="Cuánto gana y cuánto gasta al mes una enfermera en Estados Unidos"
+  badge="Sueldo y presupuesto"
+  intro="Una estimación realista empieza por separar tres cosas: lo que se gana bruto, lo que llega a tu cuenta y lo que cuesta vivir donde trabajas. Aquí tienes la referencia oficial y cómo armar tu propio cálculo."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/shorts/7_2C1sXh0Bw", title: "Pensé que ganaría menos, pero la realidad superó mis expectativas" }}
+  desde="video-salario"
+  related={related}
+/>
