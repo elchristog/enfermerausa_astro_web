@@ -1,0 +1,74 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+const faqs = [
+  {
+    question: "¿Qué hace una agencia o servicio para homologar enfermería en EE.UU.?",
+    answer: "Un servicio serio te explica el orden de los pasos oficiales (evaluación de credenciales, NCLEX-RN, licencia estatal, VisaScreen y visa) y te acompaña en cada uno. Las tarifas oficiales las cobran directamente TruMerit, NCSBN/Pearson VUE, las juntas y USCIS, no el servicio.",
+  },
+  {
+    question: "¿Enfermera en Estados Unidos es una agencia de colocación?",
+    answer: "No. Es un servicio de acompañamiento en español. No garantizamos aprobación del NCLEX, empleo ni resultado migratorio: esas decisiones son de las juntas, de los empleadores y de USCIS.",
+  },
+  {
+    question: "¿Cómo sé si un servicio de homologación es confiable?",
+    answer: "Pide el precio por escrito y qué incluye y qué no, busca reseñas de clientas con nombre real en plataformas independientes y desconfía de promesas de resultado asegurado o de que no tendrás que cumplir requisitos de la junta.",
+  },
+  {
+    question: "¿Cuánto cuesta el acompañamiento de Enfermera en Estados Unidos?",
+    answer: "$2,870 en el Plan A o $2,520 en el Plan B, en un solo pago. Hay financiamiento disponible, sujeto a aprobación y país. No incluye las tarifas oficiales de las entidades.",
+  },
+];
+const sections = [
+  {
+    h2: "Qué es homologar tu carrera de enfermería",
+    paragraphs: [
+      "En la práctica, homologar es recorrer los pasos que pide la junta del estado para darte la licencia de enfermera registrada (RN): evaluar tu formación, aprobar el NCLEX-RN y obtener la licencia. Si necesitas visa de trabajo, se suma el VisaScreen y el trámite con un empleador que te patrocine. El detalle completo está en la <a href=\"/evaluacion-y-homologacion-de-titulo-enfermeria-usa/\" class=\"text-emerald-700 underline\">guía de evaluación y homologación</a>.",
+    ],
+  },
+  {
+    h2: "Qué puede hacer un acompañamiento y qué no",
+    bullets: [
+      "<strong>Sí:</strong> explicarte los pasos en orden y en español, ayudarte a entender los requisitos de la junta y acompañarte durante el proceso.",
+      "<strong>No:</strong> cambiar lo que exige la junta, aprobar el examen por ti ni asegurar empleo o visa.",
+      "<strong>No:</strong> cobrar por ti las tarifas oficiales. Las pagas tú directamente a cada entidad.",
+    ],
+    paragraphs: [
+      "Más detalle en <a href=\"/que-hacemos-y-que-no-hacemos/\" class=\"text-emerald-700 underline\">qué hacemos y qué no hacemos</a>.",
+    ],
+  },
+  {
+    h2: "Cómo elegir con quién hacerlo",
+    steps: [
+      "Precio escrito y claro: qué incluye y qué no.",
+      "Reseñas con nombre real en sitios independientes. Las nuestras están en <a href=\"https://www.trustpilot.com/review/enfermerausa.com\" target=\"_blank\" rel=\"noopener\" class=\"text-emerald-700 underline\">Trustpilot</a>.",
+      "Testimonios en video que puedas comprobar en el canal, como las <a href=\"/entrevistas/\" class=\"text-emerald-700 underline\">entrevistas</a>.",
+      "Ninguna promesa de resultado asegurado.",
+      "Que te expliquen cuáles tarifas oficiales pagarás tú y a quién.",
+    ],
+  },
+  {
+    h2: "Para quién es",
+    paragraphs: [
+      "Para enfermeras y enfermeros profesionales con título (licenciatura o equivalente) de Latinoamérica o España. No aplica a técnicos ni auxiliares de enfermería. Guías por país: <a href=\"/enfermeras-de-colombia-en-estados-unidos/\" class=\"text-emerald-700 underline\">Colombia</a>, <a href=\"/enfermeras-de-mexico-en-estados-unidos/\" class=\"text-emerald-700 underline\">México</a>, <a href=\"/enfermeras-de-espana-en-estados-unidos/\" class=\"text-emerald-700 underline\">España</a> y <a href=\"/enfermeras-de-peru-en-estados-unidos/\" class=\"text-emerald-700 underline\">Perú</a>.",
+    ],
+  },
+];
+const related = [
+  { href: "/titulo-de-enfermeria-extranjero-valido-en-estados-unidos/", label: "¿Es válido tu título de enfermería extranjero en EE.UU.?" },
+  { href: "/cuanto-gana-y-cuanto-gasta-una-enfermera-en-estados-unidos/", label: "Cuánto gana y cuánto gasta una enfermera en EE.UU." },
+  { href: "/que-hacemos-y-que-no-hacemos/", label: "Qué hacemos y qué no hacemos" },
+];
+---
+<VideoMirror
+  slug="enfermeras-extranjeras-en-usa-homologa-tu-carrera"
+  title="Enfermeras extranjeras en EE.UU.: homologa tu carrera"
+  description="Cómo homologar tu carrera de enfermería en Estados Unidos y qué puede hacer un servicio de acompañamiento en español (y qué no). Pasos y precio claros, sin promesas."
+  h1="Enfermeras extranjeras en EE.UU.: cómo homologar tu carrera y con quién hacerlo"
+  badge="Homologar tu carrera"
+  intro="Homologar es seguir los pasos oficiales para obtener tu licencia de enfermera registrada. Aquí ves qué incluye, qué papel tiene un servicio de acompañamiento y cómo elegir sin caer en promesas."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/shorts/CssfeqNY_TY", title: "Enfermeras extranjeras triunfando en USA: homologa tu carrera" }}
+  desde="video-homologa"
+  related={related}
+/>
