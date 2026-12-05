@@ -1,0 +1,70 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+const faqs = [
+  {
+    question: "¿Mi título de enfermería extranjero es válido en Estados Unidos?",
+    answer: "No se acepta tal cual. La junta de enfermería de cada estado decide qué informe de evaluación acepta; el más usado es el CES Professional de TruMerit (antes CGFNS). Después hay que aprobar el NCLEX-RN y obtener la licencia del estado. Tu título y tu registro profesional sí son la base del proceso.",
+  },
+  {
+    question: "¿Revalidar o homologar es lo mismo?",
+    answer: "En la práctica la gente usa ambas palabras para el mismo recorrido: evaluar tu formación, aprobar el NCLEX-RN y obtener la licencia. No existe un trámite único llamado así: lo que se hace es lo que pide la junta del estado donde pedirás la licencia.",
+  },
+  {
+    question: "¿Cuánto cuesta la evaluación de credenciales?",
+    answer: "La evaluación CES Professional de TruMerit cuesta $485 según su tarifario (revisado el 20 de noviembre de 2026). Las tarifas cambian: confirma el monto en la página de TruMerit antes de pagar. Esa tarifa se paga directamente a TruMerit.",
+  },
+  {
+    question: "¿Puedo empezar sin ser licenciada o titulada?",
+    answer: "Nuestro acompañamiento es para enfermeras y enfermeros profesionales con título (licenciatura o equivalente). No aplica a técnicos ni auxiliares de enfermería.",
+  },
+];
+const sections = [
+  {
+    h2: "Qué significa que tu título sea «válido» en EE.UU.",
+    paragraphs: [
+      "Estados Unidos no revalida el título con un sello único. La licencia la da la <strong>junta de enfermería de cada estado</strong>, y cada junta fija sus requisitos. Lo que sí es igual en casi todos: alguien independiente evalúa tu formación y tu licencia de origen, y luego apruebas el examen NCLEX-RN.",
+    ],
+  },
+  {
+    h2: "Los pasos para validar tu título",
+    steps: [
+      "<strong>Elige el estado</strong> donde pedirás la licencia y lee los requisitos de su junta. Ejemplo con guía propia: <a href=\"/requisitos-nclex-florida-enfermera-extranjera/\" class=\"text-emerald-700 underline\">Florida</a>.",
+      "<strong>Evalúa tus credenciales</strong> con un organismo que la junta acepte, como el informe CES Professional de <a href=\"https://www.trumerit.org/\" target=\"_blank\" rel=\"noopener\" class=\"text-emerald-700 underline\">TruMerit</a>.",
+      "<strong>Demuestra inglés</strong> si la junta o la visa lo piden. Mira <a href=\"/blog/posts/requisitos-ingles-visascreen-enfermeras-2026/\" class=\"text-emerald-700 underline\">requisitos de inglés y VisaScreen</a>.",
+      "<strong>Obtén la autorización de la junta y rinde el NCLEX-RN</strong> con Pearson VUE. Ver <a href=\"/licencia-de-enfermeria-y-examen-nclex-usa/\" class=\"text-emerald-700 underline\">licencia y examen NCLEX</a>.",
+      "<strong>VisaScreen y visa de trabajo</strong>, si no vives en EE.UU. con permiso de trabajo. Ver el <a href=\"/proceso-de-visa-y-relocalizacion-para-enfermeras/\" class=\"text-emerald-700 underline\">proceso de visa y relocalización</a>.",
+    ],
+  },
+  {
+    h2: "Qué documentos suelen pedir",
+    paragraphs: [
+      "Depende de tu país y de la junta. TruMerit tiene una página para elegir tu país con la lista exacta: <a href=\"https://www.trumerit.org/country/\" target=\"_blank\" rel=\"noopener\" class=\"text-emerald-700 underline\">elegir país en TruMerit</a>. Revísala antes de pedir papeles a tu universidad o colegio profesional. Hay guías por país para <a href=\"/enfermeras-de-colombia-en-estados-unidos/\" class=\"text-emerald-700 underline\">Colombia</a>, <a href=\"/enfermeras-de-mexico-en-estados-unidos/\" class=\"text-emerald-700 underline\">México</a>, <a href=\"/enfermeras-de-espana-en-estados-unidos/\" class=\"text-emerald-700 underline\">España</a> y <a href=\"/enfermeras-de-peru-en-estados-unidos/\" class=\"text-emerald-700 underline\">Perú</a>.",
+    ],
+    note: "Fuente de la tarifa: <a href=\"https://www.trumerit.org/support/fee-schedule\" target=\"_blank\" rel=\"noopener\" class=\"underline\">tarifario de TruMerit</a>. Las tarifas cambian.",
+  },
+  {
+    h2: "Dónde puede ayudarte un acompañamiento",
+    paragraphs: [
+      "Muchas enfermeras se pierden en el orden de los pasos, en qué documentos pedir primero o en cómo leer los requisitos de la junta en inglés. Ahí ayuda un acompañamiento en español. No cambia lo que exige la junta ni asegura el resultado.",
+    ],
+  },
+];
+const related = [
+  { href: "/evaluacion-y-homologacion-de-titulo-enfermeria-usa/", label: "Guía de evaluación y homologación del título" },
+  { href: "/licencia-de-enfermeria-y-examen-nclex-usa/", label: "Licencia de enfermería y examen NCLEX" },
+  { href: "/que-hacemos-y-que-no-hacemos/", label: "Qué hacemos y qué no hacemos" },
+];
+---
+<VideoMirror
+  slug="titulo-de-enfermeria-extranjero-valido-en-estados-unidos"
+  title="Título de enfermería extranjero válido en EE.UU."
+  description="Cómo validar o revalidar tu título de enfermería extranjero en Estados Unidos: evaluación de credenciales, NCLEX y licencia estatal. Pasos y fuentes oficiales."
+  h1="¿Es válido tu título de enfermería extranjero en Estados Unidos?"
+  badge="Validar tu título"
+  intro="Tu título no se acepta tal cual, pero es la base del proceso. Estos son los pasos para validarlo y convertirlo en una licencia de enfermera registrada (RN), según las fuentes oficiales."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/shorts/5YD0ItAjsO4", title: "Tu título de enfermería extranjero válido en USA" }}
+  desde="video-titulo"
+  related={related}
+/>
