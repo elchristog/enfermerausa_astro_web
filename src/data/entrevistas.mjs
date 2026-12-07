@@ -141,3 +141,16 @@ export const entrevistas = [
     tema: "Documentos y homologación",
   },
 ];
+
+// Lista de la página /entrevistas/: la entrevista nueva va AL PRINCIPIO.
+// La portada (Home) sigue usando `entrevistas` sin cambios, por pedido del usuario (dic 2026).
+export const entrevistasPagina = [
+  {
+    id: "sYeyOcJsC4c",
+    nombre: "Jennifer Zambrano",
+    titulo: "Entrevista a Jennifer Zambrano | De Ecuador a Estados Unidos: su proceso como enfermera",
+    resumen: "Jennifer Zambrano, enfermera ecuatoriana, ya completó su proceso de homologación y actualmente se prepara para presentar el NCLEX, avanzando hacia su objetivo de ejercer la enfermería en Estados Unidos.",
+    tema: "Documentos y homologación",
+  },
+  ...entrevistas,
+];
