@@ -6,9 +6,9 @@
 // No llamar "verificadas" a las reseñas: ninguna lleva la etiqueta Verified de Trustpilot.
 // DECISIÓN DEL DUEÑO: el sitio NO muestra cuántas reseñas hay (ni en texto visible ni en llms.txt).
 export const trustpilot = {
-  ratingValue: 4.6,            // TrustScore del perfil (de 1 a 5)
-  reviewCount: 21,             // SOLO para el JSON-LD (AggregateRating exige reviewCount); NO renderizar en pantalla
-  verifiedOn: '2026-12-05',    // fecha en que se leyó del perfil público
+  ratingValue: 4.7,            // TrustScore del perfil (de 1 a 5)
+  reviewCount: 24,             // SOLO para el JSON-LD (AggregateRating exige reviewCount); NO renderizar en pantalla
+  verifiedOn: '2026-12-08',    // fecha en que se leyó del perfil público
   profileUrl: 'https://www.trustpilot.com/review/enfermerausa.com',
 
   // TrustBox (widget oficial) «Review Collector», tal como lo entrega el portal de Trustpilot Business.
