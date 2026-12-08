@@ -1,0 +1,93 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+
+const faqs = [
+  {
+    question: "¿Cuánto gana una enfermera registrada (RN) en Estados Unidos?",
+    answer: "La mediana nacional es $97,550 al año ($46.90 por hora), según el BLS (mayo 2025). Es un sueldo bruto, antes de impuestos, y cambia por estado, especialidad, turno y empleador.",
+  },
+  {
+    question: "¿Cuánto más gana una enfermera con posgrado?",
+    answer: "Las enfermeras de práctica avanzada (anestesistas, parteras y enfermeras practicantes) tienen una mediana de $134,920 al año según el BLS (mayo 2025). Por rol: anestesistas $236,590, parteras $134,040 y enfermeras practicantes $132,300. Piden al menos una maestría, licencia estatal y certificación nacional.",
+  },
+  {
+    question: "¿En qué estado gana más una enfermera?",
+    answer: "En la tabla BLS de mayo 2025, California tiene la media más alta entre los estados que mostramos: $150,280 al año. Nueva York $113,440, Texas $95,380 y Florida $90,650. El neto depende del impuesto estatal y del costo de vida.",
+  },
+  {
+    question: "¿Y por ciudades?",
+    answer: "El BLS publica datos por área metropolitana, pero aquí mostramos cifras por estado, que son las que podemos respaldar con la misma fuente y fecha. Dentro de cada estado el sueldo cambia por ciudad y hospital; confírmalo en las ofertas reales.",
+  },
+  {
+    question: "¿Una enfermera extranjera gana menos que una estadounidense?",
+    answer: "No hay una escala distinta por origen: con la licencia RN del estado, el sueldo depende del estado, la especialidad, el empleador y la experiencia. Lo que cambia es el camino para llegar a la licencia.",
+  },
+];
+
+const sections = [
+  {
+    h2: "Cuánto gana una RN por estado (BLS, mayo 2025)",
+    paragraphs: [
+      "Mediana nacional de una Registered Nurse: <strong>$97,550 al año</strong> ($46.90 por hora). Medias anuales del BLS OEWS por estado:",
+    ],
+    bullets: [
+      "<strong>California:</strong> $150,280 al año ($72.25 por hora) · <a href='/salario-enfermera-california/' class='text-emerald-700 underline'>ver detalle</a>",
+      "<strong>Nueva York:</strong> $113,440 al año ($54.54 por hora) · <a href='/salario-enfermera-nueva-york/' class='text-emerald-700 underline'>ver detalle</a>",
+      "<strong>Texas:</strong> $95,380 al año ($45.86 por hora) · <a href='/salario-enfermera-texas/' class='text-emerald-700 underline'>ver detalle</a>",
+      "<strong>Florida:</strong> $90,650 al año ($43.58 por hora) · <a href='/salario-enfermera-florida/' class='text-emerald-700 underline'>ver detalle</a>",
+    ],
+    note: "Fuente: <a href='https://www.bls.gov/oes/2025/may/oes291141.htm' target='_blank' rel='noopener noreferrer' class='underline'>BLS OEWS mayo 2025, Registered Nurses (29-1141)</a>. Sueldo bruto, antes de impuestos. Texas y Florida no cobran impuesto estatal a la renta.",
+  },
+  {
+    h2: "Cuánto gana una enfermera con posgrado",
+    paragraphs: [
+      "Con una maestría, licencia estatal y certificación nacional puedes ejercer como enfermera de práctica avanzada. Mediana anual del BLS (mayo 2025):",
+    ],
+    bullets: [
+      "Anestesistas (CRNA): $236,590",
+      "Parteras (nurse midwives): $134,040",
+      "Enfermeras practicantes (nurse practitioners): $132,300",
+      "Las tres juntas: $134,920 de mediana",
+    ],
+    note: "Fuente: <a href='https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm' target='_blank' rel='noopener noreferrer' class='underline'>BLS Occupational Outlook Handbook</a>. Un posgrado hecho fuera de EE.UU. también debe pasar por la evaluación de la junta del estado; consúltalo en la sesión informativa.",
+  },
+  {
+    h2: "Qué cambia el sueldo además del estado",
+    bullets: [
+      "Especialidad y tipo de unidad.",
+      "Turno: muchos hospitales pagan diferenciales por noche o fin de semana; los montos los fija cada empleador, confírmalos en el contrato.",
+      "Horas extra: la ley federal (FLSA) exige tarifa y media tras 40 horas semanales en la mayoría de los casos.",
+    ],
+  },
+  {
+    h2: "Para llegar a ese sueldo con título extranjero",
+    paragraphs: [
+      "El sueldo es el mismo, el camino cambia: evaluación de credenciales, NCLEX-RN, licencia estatal y visa. Está explicado en <a href='/como-ser-enfermera-en-estados-unidos-paso-a-paso/' class='text-emerald-700 underline'>cómo ser enfermera en Estados Unidos, paso a paso</a>. Para el desglose por hora, semana y mes, mira <a href='/blog/posts/cuanto-gana-enfermera-usa-por-hora-semana-mes-2026/' class='text-emerald-700 underline'>cuánto gana una enfermera por hora, semana y mes</a>.",
+    ],
+  },
+];
+
+const related = [
+  { href: "/salarios-de-enfermeros-en-estados-unidos/", label: "Tabla completa de salarios de enfermeros por estado" },
+  { href: "/cuanto-gana-y-cuanto-gasta-una-enfermera-en-estados-unidos/", label: "Cuánto gana y cuánto gasta al mes una enfermera" },
+  { href: "/blog/posts/especialidades-enfermeria-mejor-pagadas-usa-2026/", label: "Especialidades de enfermería mejor pagadas" },
+  { href: "/como-ser-enfermera-en-estados-unidos-paso-a-paso/", label: "Cómo ser enfermera en Estados Unidos, paso a paso" },
+];
+---
+
+<VideoMirror
+  slug="cuanto-gana-una-enfermera-en-estados-unidos-por-estado-y-posgrado"
+  title="Cuánto gana una enfermera en EE.UU.: por estado y con posgrado"
+  description="$97,550 al año de mediana (BLS 2025). Salario de enfermera RN por estado y cuánto ganan anestesistas, parteras y enfermeras practicantes con posgrado."
+  h1="¿Cuánto gana una enfermera en Estados Unidos? Salario por estado y con posgrado"
+  badge="Salarios · BLS 2025"
+  intro="<strong>Respuesta corta:</strong> una enfermera registrada (RN) gana en mediana <strong>$97,550 al año</strong> ($46.90 por hora, BLS mayo 2025). Por estado va de $90,650 en Florida a $150,280 en California, y con posgrado la mediana sube a $134,920."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/watch?v=SN0FxdyBPxg", title: "¿Cuánto gana una enfermera en Estados Unidos? Salario por ciudades y posgrados" }}
+  videoId="SN0FxdyBPxg"
+  videoLabel="video de YouTube"
+  reviewed="8 de diciembre de 2026"
+  desde="espejo_salario_posgrado"
+  related={related}
+/>
