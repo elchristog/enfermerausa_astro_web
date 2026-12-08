@@ -1,0 +1,86 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+
+const faqs = [
+  {
+    question: "¿Puedo ser enfermera en Estados Unidos con mi título de otro país?",
+    answer: "Sí es posible, pero el título no se acepta tal cual. La junta de enfermería del estado pide una evaluación de credenciales, aprobar el examen NCLEX-RN y obtener la licencia estatal. Si necesitas visa de trabajo, también el VisaScreen. Ninguna página puede garantizar el resultado: lo deciden las juntas, los empleadores y USCIS.",
+  },
+  {
+    question: "¿Cuáles son los pasos para ser enfermera en EE.UU.?",
+    answer: "Cinco etapas: elegir el estado de la licencia, evaluar tu título, demostrar inglés si te lo piden, aprobar el NCLEX-RN y obtener la licencia, y después el VisaScreen y la vía migratoria con un empleador que te patrocine.",
+  },
+  {
+    question: "¿Cuánto cuestan las tarifas oficiales?",
+    answer: "Con las tarifas vigentes: evaluación CES Professional $485, VisaScreen $740, NCLEX $200 (sube a $350 desde el 1 de febrero de 2027) y la tarifa de la junta estatal (en Florida, $110). Sumadas, $1,535 con el NCLEX actual y $1,685 desde febrero de 2027, sin contar inglés, traducciones, huellas, viaje ni los trámites migratorios.",
+  },
+  {
+    question: "¿Cuánto se tarda en total?",
+    answer: "Depende de tus documentos, tu inglés, el estado y la fila migratoria. Se mide en meses o años y nadie puede prometerte una fecha. La guía de tiempos por etapa está en nuestro blog.",
+  },
+  {
+    question: "¿Enfermera en Estados Unidos es una agencia de colocación?",
+    answer: "No. Es un servicio de acompañamiento en español: explica los pasos oficiales y te acompaña en el proceso. No garantiza aprobación del NCLEX, empleo ni resultado migratorio.",
+  },
+];
+
+const sections = [
+  {
+    h2: "Los pasos, en orden",
+    steps: [
+      "<strong>Elige el estado de tu licencia.</strong> Cada junta define sus requisitos. Ejemplo con guía propia: <a href='/requisitos-nclex-florida-enfermera-extranjera/' class='text-emerald-700 underline'>requisitos de Florida para enfermera extranjera</a>.",
+      "<strong>Evalúa tu título.</strong> Un organismo que la junta acepte revisa tu formación y tu licencia de origen; el más usado es el informe CES Professional de TruMerit (antes CGFNS). Guía: <a href='/evaluacion-y-homologacion-de-titulo-enfermeria-usa/' class='text-emerald-700 underline'>homologación de título</a>.",
+      "<strong>Demuestra inglés</strong> si la junta o la visa lo piden: <a href='/blog/posts/requisitos-ingles-visascreen-enfermeras-2026/' class='text-emerald-700 underline'>requisitos de inglés y VisaScreen</a>.",
+      "<strong>Obtén la autorización de la junta y rinde el NCLEX-RN</strong> con Pearson VUE: <a href='/licencia-de-enfermeria-y-examen-nclex-usa/' class='text-emerald-700 underline'>licencia y examen NCLEX</a>. Para estudiar: <a href='/blog/posts/preparacion-examen-nclex-rn-espanol-2026/' class='text-emerald-700 underline'>preparación del NCLEX en español</a>.",
+      "<strong>VisaScreen y visa.</strong> El <a href='/que-es-el-visascreen-costo-requisitos-pasos/' class='text-emerald-700 underline'>VisaScreen</a> es el requisito de TruMerit para visas de trabajo; la petición migratoria la presenta tu empleador: <a href='/proceso-de-visa-y-relocalizacion-para-enfermeras/' class='text-emerald-700 underline'>proceso de visa y relocalización</a>.",
+      "<strong>Empleo con patrocinio.</strong> Cómo leer las ofertas: <a href='/ofertas-de-empleo-para-enfermeras-en-usa/' class='text-emerald-700 underline'>ofertas de empleo para enfermeras en EE.UU.</a>.",
+    ],
+  },
+  {
+    h2: "Tarifas oficiales de cada etapa (USD)",
+    bullets: [
+      "Evaluación de credenciales CES Professional: $485 (TruMerit).",
+      "VisaScreen, solicitud inicial: $740 (TruMerit).",
+      "Solicitud a la junta estatal, ejemplo Florida: $110.",
+      "Examen NCLEX-RN: $200 hasta el 31 de enero de 2027 y $350 desde el 1 de febrero de 2027 (NCSBN / Pearson VUE).",
+    ],
+    note: "Tarifas de TruMerit, NCSBN y la junta de Florida, revisadas el 20 de noviembre de 2026. Se pagan directamente a cada entidad y cambian: confírmalas en la fuente antes de pagar. Detalle por país: <a href='/enfermeras-de-colombia-en-estados-unidos/' class='underline'>Colombia</a> · <a href='/enfermeras-de-mexico-en-estados-unidos/' class='underline'>México</a> · <a href='/enfermeras-de-espana-en-estados-unidos/' class='underline'>España</a> · <a href='/enfermeras-de-peru-en-estados-unidos/' class='underline'>Perú</a>.",
+  },
+  {
+    h2: "Cuánto se gana al final del camino",
+    paragraphs: [
+      "Con la licencia RN cobras como cualquier otra enfermera del estado y la especialidad: la mediana nacional es de $97,550 al año ($46.90 por hora, BLS mayo 2025). Mira la tabla por estado en <a href='/salarios-de-enfermeros-en-estados-unidos/' class='text-emerald-700 underline'>cuánto gana una enfermera en Estados Unidos</a>.",
+    ],
+  },
+  {
+    h2: "Si ya estás en EE.UU. o ya eres CNA",
+    paragraphs: [
+      "Hay rutas específicas si ya vives en EE.UU. sin licencia RN o si trabajas como asistente: <a href='/enfermera-sin-licencia-rn-en-estados-unidos/' class='text-emerald-700 underline'>guía para obtener la licencia RN</a> y <a href='/blog/posts/de-cna-a-rn-con-titulo-extranjero-la-ruta-paso-a-paso/' class='text-emerald-700 underline'>de CNA a RN con título extranjero</a>.",
+    ],
+  },
+];
+
+const related = [
+  { href: "/evaluacion-y-homologacion-de-titulo-enfermeria-usa/", label: "Evaluación y homologación de título de enfermería" },
+  { href: "/blog/posts/cuanto-tarda-proceso-completo-enfermeria-usa-2026/", label: "Cuánto tarda el proceso completo, etapa por etapa" },
+  { href: "/visa-tn-para-enfermeras-trabajar-en-usa/", label: "Visa TN para enfermeras de Canadá y México" },
+  { href: "/cuanto-gana-una-enfermera-en-estados-unidos-por-estado-y-posgrado/", label: "Cuánto gana una enfermera: por estado y con posgrado" },
+];
+---
+
+<VideoMirror
+  slug="como-ser-enfermera-en-estados-unidos-paso-a-paso"
+  title="Cómo ser enfermera en Estados Unidos: paso a paso (2026)"
+  description="Los pasos oficiales para ejercer como enfermera RN en EE.UU. con título extranjero: evaluación, NCLEX, licencia, VisaScreen y empleo, con tarifas oficiales."
+  h1="Cómo ser enfermera en Estados Unidos con título extranjero: paso a paso"
+  badge="Guía · Paso a paso"
+  intro="<strong>Respuesta corta:</strong> evalúas tu título, apruebas el NCLEX-RN, obtienes la licencia del estado y, si necesitas visa de trabajo, haces el VisaScreen y el trámite migratorio con un empleador que te patrocine. Aquí está cada etapa, en orden y con sus tarifas oficiales."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/watch?v=jq2yBQgmFt0", title: "Cómo ser enfermera en Estados Unidos - Paso a paso" }}
+  videoId="jq2yBQgmFt0"
+  videoLabel="video de YouTube"
+  reviewed="8 de diciembre de 2026"
+  desde="espejo_paso_a_paso"
+  related={related}
+/>
