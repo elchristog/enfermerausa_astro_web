@@ -1,0 +1,85 @@
+---
+import VideoMirror from "@/components/VideoMirror.astro";
+
+const faqs = [
+  {
+    question: "¿Quién puede pedir la visa TN como enfermera?",
+    answer: "Solo ciudadanos de Canadá o de México. USCIS exige que la profesión esté incluida en el tratado USMCA, que tengas una oferta de trabajo de un empleador en EE.UU. y que cumplas las calificaciones de la profesión. Si tu nacionalidad es de otro país, la TN no es una opción.",
+  },
+  {
+    question: "¿Necesito la licencia RN antes de entrar con TN?",
+    answer: "Sí. Según el manual de políticas de USCIS, la enfermera registrada debe presentar una licencia estatal permanente o temporal (u otra autorización temporal para ejercer como RN) emitida por la junta de enfermería del estado donde trabajará. Por eso el camino pasa primero por evaluar tu título, aprobar el NCLEX-RN y obtener la licencia.",
+  },
+  {
+    question: "¿La TN da residencia (green card)?",
+    answer: "No. La TN es una clasificación temporal de trabajo. La residencia por empleo es otro trámite, con una petición que presenta tu empleador; en nuestras guías la explicamos como parte de la ruta EB-3.",
+  },
+  {
+    question: "¿Qué hago si no soy de Canadá ni de México?",
+    answer: "Tu vía de trabajo suele ser la residencia por empleo con patrocinio (EB-3), después de la evaluación de credenciales, el NCLEX-RN y el VisaScreen. Ninguna página puede garantizar un resultado: lo deciden las juntas, los empleadores y USCIS.",
+  },
+  {
+    question: "¿Enfermera en Estados Unidos consigue la visa TN por mí?",
+    answer: "No. Somos un servicio de acompañamiento en español, no una agencia de colocación ni un despacho de abogados. Te explicamos los pasos oficiales y la visa la decide el gobierno de EE.UU.",
+  },
+];
+
+const sections = [
+  {
+    h2: "Qué es la visa TN y para quién sirve",
+    paragraphs: [
+      "La TN es una clasificación de trabajo temporal que el tratado USMCA (antes TLCAN) abre a profesionales de <strong>Canadá y México</strong>. La enfermera registrada (RN) está entre las profesiones cubiertas, siempre con una oferta de trabajo ya acordada con un empleador en EE.UU.",
+      "Si eres de México, la visa se solicita directamente en un consulado de EE.UU. en México. Si eres de Canadá, el trámite se hace de otra forma en la frontera o en el aeropuerto. Los detalles y formularios los publica <a href='https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals' target='_blank' rel='noopener noreferrer' class='text-emerald-700 underline'>USCIS</a>.",
+    ],
+  },
+  {
+    h2: "Lo que pide USCIS a una enfermera",
+    bullets: [
+      "Ciudadanía canadiense o mexicana.",
+      "Una oferta de trabajo como RN con un empleador en EE.UU.",
+      "Licencia de enfermería del estado donde vas a trabajar (permanente o temporal), no solo tu título de origen.",
+      "Documentos de tu título y de tu licencia en tu país.",
+    ],
+    note: "Fuente: <a href='https://www.uscis.gov/policy-manual/volume-2-part-p-chapter-6' target='_blank' rel='noopener noreferrer' class='underline'>USCIS Policy Manual, Vol. 2, Parte P, cap. 6</a>. Revisa siempre la fuente oficial antes de pagar o viajar: las reglas cambian.",
+  },
+  {
+    h2: "Los pasos para llegar a la TN, en orden",
+    steps: [
+      "<strong>Evalúa tu título</strong> con un organismo que acepte la junta del estado. Guía: <a href='/evaluacion-y-homologacion-de-titulo-enfermeria-usa/' class='text-emerald-700 underline'>homologación de título</a>.",
+      "<strong>Aprueba el NCLEX-RN y obtén la licencia estatal.</strong> Guía: <a href='/licencia-de-enfermeria-y-examen-nclex-usa/' class='text-emerald-700 underline'>licencia y examen NCLEX</a>.",
+      "<strong>Consigue una oferta de trabajo</strong> de un empleador en EE.UU. Mira cómo leerlas en <a href='/ofertas-de-empleo-para-enfermeras-en-usa/' class='text-emerald-700 underline'>ofertas de empleo para enfermeras</a>.",
+      "<strong>Solicita la TN</strong> en el consulado (México) o en el punto de entrada (Canadá), con licencia y carta del empleador.",
+    ],
+  },
+  {
+    h2: "TN o EB-3: cuál te toca",
+    paragraphs: [
+      "La TN es temporal y solo para ciudadanos de Canadá y México. La residencia por empleo (EB-3) es la ruta que la mayoría de nuestras estudiantes de otros países necesita, con patrocinio de un empleador. Lo explicamos paso a paso en <a href='/proceso-de-visa-y-relocalizacion-para-enfermeras/' class='text-emerald-700 underline'>proceso de visa y relocalización</a> y, si eres de México, en la <a href='/enfermeras-de-mexico-en-estados-unidos/' class='text-emerald-700 underline'>guía para enfermeras de México</a>.",
+    ],
+  },
+];
+
+const related = [
+  { href: "/proceso-de-visa-y-relocalizacion-para-enfermeras/", label: "Proceso de visa y relocalización para enfermeras" },
+  { href: "/enfermeras-de-mexico-en-estados-unidos/", label: "Enfermeras de México en Estados Unidos: proceso y costos" },
+  { href: "/que-es-el-visascreen-costo-requisitos-pasos/", label: "Qué es el VisaScreen: costo, requisitos y pasos" },
+  { href: "/como-ser-enfermera-en-estados-unidos-paso-a-paso/", label: "Cómo ser enfermera en Estados Unidos, paso a paso" },
+];
+---
+
+<VideoMirror
+  slug="visa-tn-para-enfermeras-trabajar-en-usa"
+  title="Visa TN para enfermeras: requisitos para trabajar en EE.UU."
+  description="Quién puede pedir la visa TN como enfermera, qué exige USCIS (licencia RN estatal y oferta de empleo) y qué hacer si no eres de Canadá ni de México."
+  h1="Visa TN para enfermeras: quién puede pedirla y qué necesitas para trabajar en EE.UU."
+  badge="Visa · TN"
+  intro="<strong>Respuesta corta:</strong> la visa TN es solo para ciudadanos de Canadá y México, exige una oferta de trabajo y, para una enfermera, una licencia RN del estado donde va a trabajar. Si eres de otro país, tu ruta es otra."
+  sections={sections}
+  faqs={faqs}
+  video={{ url: "https://www.youtube.com/watch?v=tP9fitcYGnA", title: "¡Visa TN para ENFERMERAS! trabajar en USA" }}
+  videoId="tP9fitcYGnA"
+  videoLabel="video de YouTube"
+  reviewed="8 de diciembre de 2026"
+  desde="espejo_visa_tn"
+  related={related}
+/>
