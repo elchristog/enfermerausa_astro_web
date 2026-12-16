@@ -45,6 +45,7 @@ En este episodio oficial de nuestro canal de YouTube **Enfermera en Estados Unid
 Si deseas dar el paso hacia tu ejercicio profesional en EE.UU. con residencia permanente (Green Card):
 
 * [Evalúa tus Requisitos de Homologación con CGFNS](/evaluacion-y-homologacion-de-titulo-enfermeria-usa/)
+* [Qué es CGFNS (hoy TruMerit) y cuándo lo necesitas](/blog/posts/que-es-cgfns-trumerit-y-cuando-lo-necesitas/)
 * [Prepara y Aprueba el Examen NCLEX-RN](/licencia-de-enfermeria-y-examen-nclex-usa/)
 * [Consulta Ofertas de Empleo con Patrocinio EB-3](/ofertas-de-empleo-para-enfermeras-en-usa/)
 * [Revisa la Tabla Salarial 2026 por Estado](/salarios-de-enfermeros-en-estados-unidos/)
