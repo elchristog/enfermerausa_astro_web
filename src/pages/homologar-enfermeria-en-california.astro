@@ -1,0 +1,229 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const faqs = [
+  {
+    question: "¿Puede una enfermera extranjera homologar su título en California?",
+    answer: "Sí. Si te formaste fuera de Estados Unidos, aplicas al Board of Registered Nursing (BRN) por el Método 3, para graduadas internacionales. El BRN evalúa tu educación caso por caso contra el currículo que exige California (CCR 1426) y, si tu expediente cumple, te declara elegible para presentar el NCLEX-RN.",
+  },
+  {
+    question: "¿Necesito pasar un examen de CGFNS para licenciarme en California?",
+    answer: "No. A diferencia de otros estados, el BRN evalúa él mismo tus transcripts y no exige el examen de CGFNS. Sí acepta transcripts suministrados a través de CGFNS (hoy TruMerit), pero la evaluación de equivalencia la hace directamente el Board con los documentos que tu universidad le envía.",
+  },
+  {
+    question: "¿Puedo aplicar a California sin número de Seguro Social (SSN)?",
+    answer: "Necesitas un SSN o un ITIN: el BRN no procesa solicitudes sin uno de los dos. La buena noticia es que acepta el ITIN en lugar del SSN desde el 1 de abril de 2015, según la sección 30 del Business and Professions Code y la guía EDP-I-35 del propio BRN.",
+  },
+  {
+    question: "¿Cuánto cuesta el proceso ante el BRN y el NCLEX en California?",
+    answer: "La base es $950: $750 de la aplicación por examen para graduadas internacionales (Fee Schedule del BRN) más $200 del registro del NCLEX en Pearson VUE. Si estás fuera de California, la tarjeta de huellas cuesta $49; el permiso interino es opcional y cuesta $100. NCSBN anunció que el registro del NCLEX sube a $350 desde el 1 de febrero de 2027. Traducciones, cursos para corregir deficiencias y el VisaScreen (si necesitas visa) se pagan aparte.",
+  },
+  {
+    question: "¿Qué pasa si el BRN encuentra una deficiencia en mi educación?",
+    answer: "Recibes una carta de deficiencia que indica el área faltante, y debes completar un curso aprobado en Estados Unidos en esa materia antes de ser elegible para el NCLEX. Las deficiencias más comunes en graduadas internacionales son obstetricia, pediatría y salud mental/psiquiatría, y la causa más frecuente es la regla de concurrencia: teoría y clínica cursadas en períodos distintos.",
+  },
+  {
+    question: "¿Cuánto tarda el BRN en procesar mi solicitud?",
+    answer: "El BRN publica tiempos de procesamiento de 10 a 12 semanas para las solicitudes de licencia por examen. A eso se suma lo que tarde tu universidad en enviar los transcripts y el formulario Breakdown, y el tiempo de cualquier curso de deficiencia si el Board lo pide.",
+  },
+  {
+    question: "¿Puedo trabajar como enfermera mientras espero mi licencia de California?",
+    answer: "No puedes ejercer como RN sin licencia. El BRN ofrece un permiso interino opcional ($100) que, una vez aprobado tu expediente, te permite trabajar como enfermera bajo la supervisión de una RN con licencia mientras presentas el NCLEX. Confirma las condiciones vigentes del permiso en el BRN antes de contar con él.",
+  },
+  {
+    question: "¿California acepta mi licencia de RN de otro estado?",
+    answer: "Sí, por la ruta de endorsement (licencia por endoso): si ya eres RN en otro estado y aprobaste el NCLEX, no repites el examen. Presentas la solicitud de endorsement ante el BRN con su tarifa y requisitos propios, distintos a los del Método 3 de esta guía.",
+  },
+];
+---
+
+<BaseLayout
+  title="Cómo homologar tu título de enfermería en California siendo extranjera: requisitos del BRN, deficiencias comunes y NCLEX (2026)"
+  description="Guía para enfermeras formadas fuera de EE.UU. que quieren su licencia RN en California: Método 3 del BRN, regla de concurrencia, deficiencias comunes, costos oficiales y NCLEX."
+  canonical="https://enfermerausa.com/homologar-enfermeria-en-california/"
+  type="info"
+  faqs={faqs}
+>
+  <div class="py-12 md:py-20 bg-gray-50 border-b border-gray-200">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+      <div class="max-w-3xl">
+        <span class="text-emerald-700 font-bold text-xs uppercase tracking-wider bg-emerald-100 px-3 py-1 rounded-full">California · Licencia RN</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mt-4 mb-6">
+          Cómo homologar tu título de enfermería en California siendo extranjera
+        </h1>
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">
+          <strong>Respuesta corta:</strong> sí puedes. Si te formaste fuera de Estados Unidos, California te permite aplicar por el <strong>Método 3</strong> del Board of Registered Nursing (BRN): el Board evalúa tu educación caso por caso y, si cumple el currículo de California, te autoriza a presentar el NCLEX-RN. Esta guía explica los requisitos, los costos oficiales y la regla que más expedientes frena.
+        </p>
+        <p class="text-sm text-gray-500 mb-6">
+          Actualizado el 16 de diciembre de 2026 con las páginas del <a href="https://www.rn.ca.gov/" target="_blank" rel="noopener" class="underline text-emerald-700">California Board of Registered Nursing</a>, el HCAI y NCSBN. Los requisitos y tarifas cambian: confirma en el BRN antes de pagar.
+        </p>
+        <a href="/sesion-informativa/?desde=california" class="inline-flex items-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-lg shadow gap-2">
+          <span>Sesión informativa gratuita</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-16 bg-white">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8 max-w-4xl space-y-10">
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">California te necesita, pero su Board es el más estricto</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          California enfrenta la mayor escasez de enfermeras del país. Según el <strong>Departamento de Acceso y Información de Salud de California (HCAI)</strong>, al estado le faltaban <strong>18,793 enfermeras registradas en 2025</strong> y la brecha crecerá a <strong>61,141 en 2033</strong>. Al mismo tiempo, los datos del propio BRN muestran que en 2024–25 los programas de enfermería del estado aceptaron solo el <strong>32% de las aplicaciones calificadas</strong>: no hay cupos para formar a todas las que se necesitan, como reportó la cadena <a href="https://fremontpost.com/stories/california-needs-more-nurses-but-aspiring-nurses-face-barriers-advocates-urge-legislative-action,2345904" target="_blank" rel="noopener" class="text-emerald-700 underline">Nexstar el 15 de diciembre de 2026</a>.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Para una enfermera ya formada en Latinoamérica, esa escasez es una oportunidad real: el salario mediano de una RN en California ronda los <strong>$140,270 al año, el más alto de Estados Unidos</strong> (datos estatales y del BLS recopilados por <a href="https://www.nurseeducator.com/articles/california-nursing-shortage/" target="_blank" rel="noopener" class="text-emerald-700 underline">Nurse Educator</a>). La contrapartida: el BRN revisa la educación internacional con lupa, caso por caso, antes de autorizar el NCLEX. Llegar con el expediente correcto desde el inicio marca la diferencia.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo aplica una graduada internacional: el Método 3 del BRN</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          El BRN clasifica a las solicitantes por método, y el de las graduadas fuera de EE.UU. es el <strong>Método 3</strong>. La solicitud se presenta en línea por el sistema <strong>BreEZe</strong> del Departamento de Asuntos del Consumidor de California. El recorrido, en orden:
+        </p>
+        <ol class="list-decimal pl-6 text-gray-600 space-y-3 leading-relaxed">
+          <li><strong>Solicitud por examen (Método 3) en BreEZe.</strong> Necesitas un número de Seguro Social (SSN) o un ITIN: el BRN acepta el ITIN en lugar del SSN desde 2015. Tu nombre debe coincidir exactamente con tu documento de identidad y con el registro posterior en Pearson VUE.</li>
+          <li><strong>Documentos desde tu universidad.</strong> Tu escuela de enfermería envía los transcripts directamente al BRN y diligencia el formulario <em>Breakdown of Educational Program for International Nursing Programs</em>. Si tus documentos no están en inglés, se suma la traducción certificada. También envías copia de tu licencia o título que te habilita a ejercer en tu país.</li>
+          <li><strong>Huellas dactilares.</strong> Dentro de California se toman con Live Scan; si estás fuera del estado, envías la tarjeta de huellas ($49).</li>
+          <li><strong>Evaluación del BRN.</strong> El Board compara tu formación con el currículo de California (siguiente sección). Su página oficial de tiempos publica <strong>10 a 12 semanas</strong> de procesamiento para las solicitudes por examen.</li>
+          <li><strong>Elegibilidad y registro en Pearson VUE.</strong> Cuando el BRN te declara elegible, te registras para el NCLEX-RN ($200; NCSBN anunció que sube a $350 para registros desde el 1 de febrero de 2027) y esperas tu Autorización para Examinarte (ATT).</li>
+        </ol>
+        <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Costos oficiales</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl shadow-sm">
+          <table class="w-full text-left text-sm text-gray-700">
+            <thead class="bg-gray-100 font-bold text-gray-900 uppercase text-xs">
+              <tr><th class="px-6 py-3">Trámite</th><th class="px-6 py-3">Tarifa (USD)</th><th class="px-6 py-3">Fuente</th></tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="px-6 py-3">Aplicación por examen — graduada internacional (Método 3)</td><td class="px-6 py-3 font-semibold">$750</td><td class="px-6 py-3"><a href="https://www.rn.ca.gov/consumers/fees.shtml" target="_blank" rel="noopener" class="underline">BRN, Fee Schedule</a></td></tr>
+              <tr><td class="px-6 py-3">Permiso interino (Interim Permit, opcional)</td><td class="px-6 py-3 font-semibold">$100</td><td class="px-6 py-3"><a href="https://www.rn.ca.gov/consumers/fees.shtml" target="_blank" rel="noopener" class="underline">BRN, Fee Schedule</a></td></tr>
+              <tr><td class="px-6 py-3">Re-aplicación por examen</td><td class="px-6 py-3 font-semibold">$250</td><td class="px-6 py-3"><a href="https://www.rn.ca.gov/consumers/fees.shtml" target="_blank" rel="noopener" class="underline">BRN, Fee Schedule</a></td></tr>
+              <tr><td class="px-6 py-3">Tarjeta de huellas si estás fuera de California</td><td class="px-6 py-3 font-semibold">$49</td><td class="px-6 py-3"><a href="https://www.rn.ca.gov/consumers/fees.shtml" target="_blank" rel="noopener" class="underline">BRN, Fee Schedule</a></td></tr>
+              <tr><td class="px-6 py-3">NCLEX-RN (Pearson VUE) hasta el 31 de enero de 2027</td><td class="px-6 py-3 font-semibold">$200</td><td class="px-6 py-3"><a href="https://www.ncsbn.org/exams/application-registration/fees-and-payment.page" target="_blank" rel="noopener" class="underline">NCSBN</a></td></tr>
+              <tr><td class="px-6 py-3">NCLEX-RN desde el 1 de febrero de 2027</td><td class="px-6 py-3 font-semibold">$350</td><td class="px-6 py-3"><a href="https://www.ncsbn.org/news/nclex-fee-changes-feb1" target="_blank" rel="noopener" class="underline">NCSBN</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-gray-600 mt-4">La base del proceso es <strong>$950</strong> ($750 del BRN + $200 de Pearson VUE), sin contar huellas, traducciones, un eventual curso de deficiencia ni el VisaScreen si necesitas visa.</p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Qué evalúa el BRN de tu educación (CCR 1426)</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          La sección <strong>1426 del California Code of Regulations</strong> define el currículo mínimo que tu formación debe igualar: <strong>58 unidades semestrales</strong> en total, repartidas así:
+        </p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>18 unidades de teoría</strong> de enfermería y <strong>18 de práctica clínica</strong>.</li>
+          <li><strong>16 unidades de ciencias</strong> del comportamiento y naturales.</li>
+          <li><strong>6 unidades de comunicación</strong> (oral, escrita y grupal).</li>
+          <li>Las horas de enfermería deben cubrir las <strong>cinco áreas</strong>: médico-quirúrgica, obstetricia, pediatría, geriatría y salud mental/psiquiatría.</li>
+        </ul>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Un punto que sorprende a muchas: <strong>el BRN evalúa tus transcripts él mismo</strong>. California no exige el examen de CGFNS que piden otros estados (aunque acepta transcripts suministrados a través de CGFNS, hoy TruMerit). La equivalencia se decide con lo que tu universidad envía: los transcripts oficiales y el <em>Breakdown of Educational Program</em>, el desglose curso por curso de tu plan de estudios. Por eso ese formulario, diligenciado bien y a tiempo por tu universidad, es la pieza más importante de tu expediente. El panorama general del proceso está en nuestra <a href="/evaluacion-y-homologacion-de-titulo-enfermeria-usa/" class="text-emerald-700 underline">guía de homologación en EE.UU.</a>
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">La regla que más enfermeras latinas frena: la concurrencia</h2>
+        <div class="p-6 bg-slate-50 border-l-4 border-emerald-500 rounded-r-lg mb-6">
+          <p class="text-gray-700 leading-relaxed">
+            <strong>La regla:</strong> en cada una de las cinco áreas, la <strong>teoría y la práctica clínica deben haberse cursado al mismo tiempo</strong>, en el mismo período académico. No basta con haber visto la materia y haber hecho la práctica: California exige que hayan sido <strong>concurrentes</strong>.
+          </p>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Aquí está el problema para muchas enfermeras latinas: numerosos planes de estudio de la región enseñan primero el bloque teórico y ubican la práctica clínica en un semestre posterior. El contenido está, las horas están, pero no coinciden en el tiempo — y el BRN lo marca como <strong>deficiencia</strong>.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Las deficiencias más comunes en graduadas internacionales son <strong>obstetricia, pediatría y salud mental/psiquiatría</strong>. Si el Board encuentra una, recibes una carta de deficiencia y el camino no se cierra: completas un <strong>curso aprobado en Estados Unidos</strong> en el área faltante, con su componente clínico, y solo entonces quedas elegible para el NCLEX. Saber esto <em>antes</em> de aplicar te permite anticipar el curso, presupuestarlo y no perder meses: es la diferencia entre descubrir la deficiencia con el expediente ya pagado o llegar con el plan hecho.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Inglés: qué pide California y qué no</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Conviene separar dos cosas que suelen confundirse:
+        </p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>Para la licencia:</strong> California no impone un examen de inglés fijo a todas las graduadas internacionales. La sección <strong>1413 del CCR</strong> sí faculta al BRN a exigirte una prueba de inglés si tiene dudas razonables de tu comprensión del idioma para ejercer con seguridad. Y el NCLEX, en cualquier caso, se rinde en inglés.</li>
+          <li><strong>Para la visa:</strong> el examen de inglés formal (IELTS, TOEFL, OET u otro aceptado) es requisito del <strong>VisaScreen</strong>, el certificado que necesitas si tu ruta es una visa de trabajo. No es un requisito de la licencia en sí. Lo explicamos en <a href="/que-es-el-visascreen-costo-requisitos-pasos/" class="text-emerald-700 underline">qué es el VisaScreen</a>.</li>
+        </ul>
+        <p class="text-gray-600 leading-relaxed">
+          En la práctica: si ya vives en EE.UU. y no necesitas visa, tu frente de inglés es la preparación para rendir el NCLEX con seguridad; si vienes con visa de trabajo, sumas el examen del VisaScreen a tu plan.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Tiempos realistas y errores que alargan el proceso</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          El BRN publica <strong>10 a 12 semanas</strong> de procesamiento para las solicitudes por examen, pero el reloj total de tu caso incluye más piezas: lo que tarde tu universidad en responder y enviar documentos, el curso de una eventual deficiencia (un período académico) y tu preparación del NCLEX. Pensar el proceso en meses, con cada etapa empujada a tiempo, es lo realista.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-2">Los errores que más lo alargan:</p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>Enviar tú misma los transcripts.</strong> Deben llegar directamente desde tu universidad; los que trae la solicitante no cuentan.</li>
+          <li><strong>Pedir tarde el Breakdown a tu universidad.</strong> Es el documento que más se demora y del que depende la evaluación: se gestiona desde el día uno.</li>
+          <li><strong>Descubrir la deficiencia después de pagar.</strong> Revisar tu plan de estudios contra la regla de concurrencia antes de aplicar evita sorpresas con los $750 ya pagados.</li>
+          <li><strong>Registrarte en Pearson VUE antes de ser elegible.</strong> El registro del NCLEX se hace cuando el BRN te declara elegible; hacerlo antes no acelera nada y puede hacerte perder la tarifa.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo te preparamos en Enfermera</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          California premia a quien llega con el expediente ordenado y castiga la improvisación. Nuestro acompañamiento en español cubre el recorrido completo:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Gestión de tus documentos y homologación</h3>
+            <p class="text-sm text-gray-600">Te guiamos para reunir y presentar tu expediente ante el BRN: transcripts, Breakdown de tu universidad, traducciones y seguimiento de tu caso, incluida la revisión de tu plan de estudios frente a la regla de concurrencia.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Preparación NCLEX</h3>
+            <p class="text-sm text-gray-600">Estudio guiado en español e inglés con simulacros tipo CAT y formato NGN, para llegar al examen que autoriza California con práctica real.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Preparación de inglés</h3>
+            <p class="text-sm text-gray-600">Inglés orientado a enfermería y a los exámenes que tu ruta pida, para rendir el NCLEX con seguridad y, si aplica, aprobar el examen del VisaScreen.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Acompañamiento en cada paso</h3>
+            <p class="text-sm text-gray-600">Un plan con hitos claros desde tus documentos hasta tu licencia, con un equipo que conoce el proceso californiano y responde en tu idioma.</p>
+          </div>
+        </div>
+        <p class="text-gray-600 leading-relaxed mt-6">
+          Conoce el programa completo en <a href="/validar-enfermeria-en-usa/" class="text-emerald-700 underline">cómo validar tu enfermería en USA</a> y escucha a enfermeras latinas que ya recorrieron este camino en nuestras <a href="/entrevistas/" class="text-emerald-700 underline">entrevistas</a>. Y si California es tu meta salarial, mira también <a href="/salario-enfermera-california/" class="text-emerald-700 underline">cuánto gana una enfermera en California</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Preguntas frecuentes</h2>
+        <div class="space-y-4">
+          {faqs.map((f) => (
+            <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+              <h3 class="font-bold text-gray-900 mb-2">{f.question}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{f.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="py-12 bg-emerald-900 text-white text-center">
+    <div class="max-w-screen-md mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-3">¿California es tu estado objetivo?</h2>
+      <p class="text-emerald-100 text-sm mb-6">En la sesión informativa gratuita de los miércoles revisamos tu plan de estudios frente a las reglas del BRN y el recorrido completo hasta tu licencia.</p>
+      <a href="/sesion-informativa/?desde=california" class="inline-block bg-white text-emerald-900 font-bold px-6 py-3 rounded-lg">Reservar sesión informativa</a>
+    </div>
+  </section>
+
+  <div class="max-w-screen-xl mx-auto px-4 my-8">
+    <div class="bg-slate-100 p-4 rounded-lg border border-slate-300 text-xs text-slate-700">
+      <span class="font-bold text-emerald-800 bg-emerald-100 px-2 py-1 rounded mr-2">Fuentes oficiales</span>
+      <a href="https://www.rn.ca.gov/" target="_blank" rel="noopener" class="underline">California Board of Registered Nursing</a>
+      · <a href="https://www.rn.ca.gov/consumers/fees.shtml" target="_blank" rel="noopener" class="underline">BRN, Fee Schedule</a>
+      · <a href="http://www.rn.ca.gov/pdfs/education/edp-i-35.pdf" target="_blank" rel="noopener" class="underline">BRN, guía EDP-I-35 para graduadas internacionales</a>
+      · <a href="https://www.ncsbn.org/exams/application-registration/fees-and-payment.page" target="_blank" rel="noopener" class="underline">NCSBN, tarifas</a>
+    </div>
+  </div>
+</BaseLayout>
