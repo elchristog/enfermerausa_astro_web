@@ -14,6 +14,14 @@
 
 export const entrevistas = [
   {
+    id: "7fyhObtN5xQ",
+    nombre: "Agustina",
+    titulo: "Agustina: aprobó el NCLEX en su primer intento con 85 preguntas",
+    resumen: "Agustina, enfermera argentina que estudió en Italia, cuenta qué la motivó a proyectar su carrera en Estados Unidos y cómo vivió su preparación hasta aprobar el NCLEX en su primer intento.",
+    tema: "NCLEX",
+    uploadDate: "2026-12-05",
+  },
+  {
     id: "CpjVBZywR6g",
     nombre: "Milena",
     titulo: "Entrevista a Milena: un sueño que va más allá de ejercer enfermería en Estados Unidos",
