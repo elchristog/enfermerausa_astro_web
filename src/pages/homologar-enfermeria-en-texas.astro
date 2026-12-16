@@ -1,0 +1,258 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const faqs = [
+  {
+    question: "¿Puede una enfermera extranjera homologar su título en Texas?",
+    answer: "Sí. Si te formaste fuera de Estados Unidos, aplicas al Texas Board of Nursing (BON) con la solicitud «NCLEX Application – International Graduates (Including Puerto Rico)» en el Texas Nurse Portal. Es el paso 9 de la página oficial de licenciamiento por examen del Board: cumples los requisitos de credenciales, inglés, huellas y jurisprudencia, y el Board te declara elegible para presentar el NCLEX-RN.",
+  },
+  {
+    question: "¿Texas exige una evaluación de credenciales (CES)?",
+    answer: "Sí, y es el corazón del trámite. Texas no evalúa tu título directamente: exige un reporte CES Full Education Professional emitido por una de las cuatro evaluadoras que el Board aprueba — TruMerit (antes CGFNS), ERES, Josef Silny & Associates o The Evaluation Company (antes SpanTran) — según la lista oficial del BON actualizada el 1 de julio de 2026. El reporte debe tener menos de un año de emitido y llegar al Board directamente desde la evaluadora; las copias de la solicitante no se aceptan.",
+  },
+  {
+    question: "¿Qué examen de inglés pide Texas y con qué puntajes?",
+    answer: "Solo si tu programa de enfermería no se impartió en inglés. La lista vigente del Board (actualizada el 1 de agosto de 2026) acepta cinco exámenes: IELTS 6.5 general con 7 en speaking; TOEFL iBT 4.5 general y 4.5 en speaking (escala nueva); OET 360 en speaking, 340 en reading, 350 en writing y 320 en listening; PTE 55 general con 76 en speaking; y Michigan English Test (MET) 58 general con 59 en speaking. Desde el 1 de septiembre de 2026 el Board ya no acepta el TOEFL en papel ni por computadora. Si una parte sustancial de tu programa se impartió en inglés, la regla 217.4 permite que el Board te exima.",
+  },
+  {
+    question: "¿Qué es el NJE, el examen de jurisprudencia de Texas?",
+    answer: "Es un examen en línea de 2 horas sobre la Ley de Práctica de Enfermería de Texas (Nursing Practice Act) y las reglas del Board. Desde 2008 es obligatorio para toda solicitante del NCLEX en Texas y debes aprobarlo antes de recibir tu Autorización para Examinarte (ATT). Su tarifa ya está incluida en los $75 de la solicitud por examen, según la tabla oficial de tarifas del BON.",
+  },
+  {
+    question: "¿Cuánto cuesta el proceso completo en Texas?",
+    answer: "La base es $760: $75 de la solicitud por examen del BON (con el NJE incluido), $485 del reporte CES Professional de TruMerit y $200 del registro del NCLEX en Pearson VUE. Las huellas para el chequeo de antecedentes del DPS y el FBI se pagan aparte y su tarifa varía (ronda los $40 en IdentoGO). NCSBN anunció que el registro del NCLEX sube a $350 desde el 1 de febrero de 2027. Si necesitas visa de trabajo, el VisaScreen ($740) va por separado.",
+  },
+  {
+    question: "¿Puedo aplicar a Texas sin número de Seguro Social (SSN)?",
+    answer: "El Board contempla oficialmente a las solicitantes sin SSN emitido en EE.UU.: publica instrucciones propias de huellas para ese caso (tarjeta de huellas enviada por correo al proveedor del DPS), así que no tener SSN no bloquea el inicio del trámite. Ten en cuenta que, sin ese número, el reporte de antecedentes del FBI puede tardar más en llegar.",
+  },
+  {
+    question: "¿Cuánto tarda el Texas BON en procesar mi solicitud?",
+    answer: "Cuando el Board tiene todo — solicitud y tarifa, resultados de huellas, registro en Pearson VUE, NJE aprobado y tu reporte CES — revisa tu expediente para el ATT en un plazo de 15 días hábiles desde que llega el último documento, y la licencia permanente se emite en 15 días hábiles tras recibir tu resultado aprobatorio del NCLEX. La etapa larga no es el Board: es reunir los documentos de tu universidad para el CES. Tu ATT vale 75 días y no se prorroga.",
+  },
+  {
+    question: "¿Qué es la regla de los 4 años de Texas?",
+    answer: "Para presentar el NCLEX con Texas por primera vez debes haber trabajado como enfermera dentro de los 4 años anteriores a tu solicitud, o haberte graduado dentro de esos 4 años. Si quedas fuera de esa ventana, el Board exige reeducarte: completar un programa de enfermería nuevo. Un curso de repaso (refresher) no cuenta como reeducación, según la propia página del Board.",
+  },
+  {
+    question: "¿Texas acepta mi licencia de RN de otro estado?",
+    answer: "Sí, por endorsement (endoso): la tarifa es $150 con el NJE incluido, según la tabla oficial del BON. Si tu formación fue internacional, el endorsement también pide reporte CES y verificaciones de licencia de todas las jurisdicciones donde has tenido licencia. Además, Texas pertenece al Nurse Licensure Compact (eNLC): una licencia multistate de Texas te permite ejercer en los demás estados del compacto.",
+  },
+];
+---
+
+<BaseLayout
+  title="Cómo homologar tu título de enfermería en Texas siendo extranjera: requisitos del Texas BON, evaluación CES, NJE y NCLEX (2026)"
+  description="Guía para enfermeras formadas fuera de EE.UU. que quieren su licencia RN en Texas: solicitud internacional del Texas BON, evaluación CES, examen de jurisprudencia NJE, puntajes oficiales de inglés, costos y NCLEX."
+  canonical="https://enfermerausa.com/homologar-enfermeria-en-texas/"
+  type="info"
+  faqs={faqs}
+>
+  <div class="py-12 md:py-20 bg-gray-50 border-b border-gray-200">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+      <div class="max-w-3xl">
+        <span class="text-emerald-700 font-bold text-xs uppercase tracking-wider bg-emerald-100 px-3 py-1 rounded-full">Texas · Licencia RN</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight mt-4 mb-6">
+          Cómo homologar tu título de enfermería en Texas siendo extranjera
+        </h1>
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">
+          <strong>Respuesta corta:</strong> sí puedes. Si te formaste fuera de Estados Unidos, Texas te permite aplicar por la vía de graduadas internacionales del Texas Board of Nursing (BON): una evaluadora aprobada revisa tu educación con el reporte CES, apruebas el examen de jurisprudencia del estado (NJE) y el Board te autoriza a presentar el NCLEX-RN. Esta guía explica los requisitos, los costos oficiales y en qué se diferencia Texas de otros estados.
+        </p>
+        <p class="text-sm text-gray-500 mb-6">
+          Actualizado el 16 de diciembre de 2026 con las páginas del <a href="https://www.bon.texas.gov/" target="_blank" rel="noopener" class="underline text-emerald-700">Texas Board of Nursing</a>, la HRSA, el BLS, TruMerit y NCSBN. Los requisitos y tarifas cambian: confirma en el BON antes de pagar.
+        </p>
+        <a href="/sesion-informativa/?desde=texas" class="inline-flex items-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-lg shadow gap-2">
+          <span>Sesión informativa gratuita</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-16 bg-white">
+    <div class="max-w-screen-xl mx-auto px-4 md:px-8 max-w-4xl space-y-10">
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Texas te necesita: el segundo mayor faltante de enfermeras del país</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Según las proyecciones federales de la <strong>HRSA</strong> (Nurse Workforce Projections 2024–2039, edición de noviembre de 2026), a Texas le faltarán <strong>39,340 enfermeras registradas en 2039</strong>: un déficit del <strong>12%</strong> de su demanda y el <strong>segundo mayor del país en números absolutos</strong>, solo detrás de California. En total, 21 estados quedarán cortos de RN en 2039. La demanda texana no es un titular pasajero: es la proyección oficial a quince años.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Para una enfermera ya formada en Latinoamérica, el paquete texano es atractivo: el salario medio de una RN en Texas es de <strong>$95,380 al año ($45.86 por hora)</strong>, según el <a href="https://www.bls.gov/oes/2025/may/oes291141.htm" target="_blank" rel="noopener" class="text-emerald-700 underline">BLS (OEWS, mayo 2025)</a>, y el estado <strong>no cobra impuesto estatal sobre la renta</strong>, así que el neto rinde más que en estados con salarios parecidos. Texas emplea a 271,380 enfermeras registradas, el segundo mercado laboral de enfermería de EE.UU. El detalle salarial está en nuestra página de <a href="/salario-enfermera-texas/" class="text-emerald-700 underline">salario de enfermera en Texas</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo aplica una graduada internacional: el paso 9 del Texas BON</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          La página oficial de licenciamiento por examen del BON dedica su <strong>paso 9</strong> a las graduadas internacionales que buscan su primer ATT con Texas. El recorrido, en orden:
+        </p>
+        <ol class="list-decimal pl-6 text-gray-600 space-y-3 leading-relaxed">
+          <li><strong>Pide tu evaluación CES primero.</strong> Una de las cuatro evaluadoras aprobadas por el Board emite tu reporte CES Full Education Professional (detalle en la siguiente sección). Es la pieza que más tarda, porque tu universidad y tu autoridad de licencia deben enviar documentos directamente a la evaluadora.</li>
+          <li><strong>Solicitud en el Texas Nurse Portal.</strong> Eliges «NCLEX Application – International Graduates (Including Puerto Rico)» y pagas la tarifa por examen de <strong>$75, que ya incluye el examen de jurisprudencia (NJE)</strong>. Tu solicitud y tu tarifa valen un año: todo debe completarse dentro de ese plazo.</li>
+          <li><strong>Examen de jurisprudencia (NJE).</strong> En línea, 2 horas, sobre la Nursing Practice Act de Texas y las reglas del Board. Es obligatorio antes de que te emitan el ATT.</li>
+          <li><strong>Huellas y chequeo de antecedentes.</strong> Desde 2004, toda solicitante envía huellas para el chequeo criminal del Departamento de Seguridad Pública de Texas (DPS) y el FBI; los resultados llegan directo al Board y no sirven los de otro trámite. Si no tienes SSN emitido en EE.UU., el Board tiene instrucciones específicas para tu caso (tarjeta de huellas por correo).</li>
+          <li><strong>Inglés, si tu programa no fue en inglés.</strong> Presentas el resultado aprobatorio de uno de los cinco exámenes aceptados, enviado directamente por la entidad examinadora (puntajes en su sección, más abajo).</li>
+          <li><strong>Verificación de licencia (VR).</strong> De cada país, estado o territorio donde tengas o hayas tenido licencia, enviada directamente por la autoridad con su sello oficial; vale un año. La verificación de tu país de origen ya viene incluida dentro del reporte CES curso por curso.</li>
+          <li><strong>Registro en Pearson VUE.</strong> Cuesta $200 y debe estar completo antes de que el Board pueda emitir tu ATT (NCSBN anunció que sube a $350 para registros desde el 1 de febrero de 2027).</li>
+          <li><strong>ATT y examen.</strong> Con todo recibido, el Board revisa tu expediente en <strong>15 días hábiles</strong> desde el último documento; tu ATT llega por correo y vale <strong>75 días, sin prórroga</strong>. Si eres elegible, junto con el ATT se publica tu permiso de Graduate Nurse (GN). Al aprobar el NCLEX, la licencia permanente se emite en 15 días hábiles.</li>
+        </ol>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          ¿Ya eres RN en otro estado? La ruta es el <strong>endorsement</strong>: $150 con el NJE incluido. Si tu formación fue internacional, el endorsement también exige reporte CES y las verificaciones de licencia. Y como Texas pertenece al <strong>Nurse Licensure Compact (eNLC)</strong>, una licencia multistate texana sirve en los demás estados del compacto.
+        </p>
+        <h3 class="text-xl font-bold text-gray-900 mt-8 mb-4">Costos oficiales</h3>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl shadow-sm">
+          <table class="w-full text-left text-sm text-gray-700">
+            <thead class="bg-gray-100 font-bold text-gray-900 uppercase text-xs">
+              <tr><th class="px-6 py-3">Trámite</th><th class="px-6 py-3">Tarifa (USD)</th><th class="px-6 py-3">Fuente</th></tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="px-6 py-3">Solicitud por examen — graduada internacional (incluye el NJE)</td><td class="px-6 py-3 font-semibold">$75</td><td class="px-6 py-3"><a href="https://www.bon.texas.gov/forms_fees.asp.html" target="_blank" rel="noopener" class="underline">Texas BON, Schedule of Fees</a></td></tr>
+              <tr><td class="px-6 py-3">Evaluación CES Professional Report (TruMerit)</td><td class="px-6 py-3 font-semibold">$485</td><td class="px-6 py-3"><a href="https://www.trumerit.org/support/fee-schedule" target="_blank" rel="noopener" class="underline">TruMerit, Fee Schedule</a></td></tr>
+              <tr><td class="px-6 py-3">Huellas — chequeo de antecedentes DPS/FBI</td><td class="px-6 py-3 font-semibold">Varía (≈$40)</td><td class="px-6 py-3"><a href="https://www.bon.texas.gov/forms_fees.asp.html" target="_blank" rel="noopener" class="underline">Texas BON, Cap. 223: la fijan DPS/FBI</a></td></tr>
+              <tr><td class="px-6 py-3">NCLEX-RN (Pearson VUE) hasta el 31 de enero de 2027</td><td class="px-6 py-3 font-semibold">$200</td><td class="px-6 py-3"><a href="https://www.ncsbn.org/exams/application-registration/fees-and-payment.page" target="_blank" rel="noopener" class="underline">NCSBN</a></td></tr>
+              <tr><td class="px-6 py-3">NCLEX-RN desde el 1 de febrero de 2027</td><td class="px-6 py-3 font-semibold">$350</td><td class="px-6 py-3"><a href="https://www.ncsbn.org/news/nclex-fee-changes-feb1" target="_blank" rel="noopener" class="underline">NCSBN</a></td></tr>
+              <tr><td class="px-6 py-3">Endorsement desde otro estado (incluye el NJE)</td><td class="px-6 py-3 font-semibold">$150</td><td class="px-6 py-3"><a href="https://www.bon.texas.gov/forms_fees.asp.html" target="_blank" rel="noopener" class="underline">Texas BON, Schedule of Fees</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-gray-600 mt-4">La base del proceso es <strong>$760</strong> ($75 del BON + $485 del CES + $200 de Pearson VUE), sin contar huellas, el examen de inglés si te aplica, traducciones ni el VisaScreen si necesitas visa.</p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Quién evalúa tu título en Texas: el reporte CES</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Aquí está la gran diferencia con California: <strong>el Texas BON no revisa tus transcripts por su cuenta</strong>. Delega la evaluación en agencias privadas que él aprueba, y su lista oficial (actualizada el 1 de julio de 2026) tiene exactamente cuatro:
+        </p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>TruMerit</strong> (antes CGFNS): reporte «For Licensure or Registration» — el CES Professional Report, $485.</li>
+          <li><strong>ERES</strong> (Educational Records Evaluation Service): reporte «Evaluation for Nursing License».</li>
+          <li><strong>Josef Silny &amp; Associates</strong>: reporte «Applications for Licensure (Boards of Nursing Applicants)».</li>
+          <li><strong>The Evaluation Company (TEC)</strong>, antes SpanTran: reporte «Nursing Course Analysis».</li>
+        </ul>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          El reporte compara tu formación, curso por curso, con la de un programa de RN de EE.UU. y valida tus licencias. Tres reglas del Board que conviene memorizar: el reporte debe tener <strong>menos de un año</strong> de emitido cuando lo recibe el Board; debe llegar <strong>directamente desde la evaluadora</strong> (tu copia no vale); y cada evaluadora cobra su propia tarifa, así que compara antes de ordenar — el reporte no es transferible entre agencias. El panorama general del proceso está en nuestra <a href="/evaluacion-y-homologacion-de-titulo-enfermeria-usa/" class="text-emerald-700 underline">guía de homologación en EE.UU.</a>
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">La fricción propia de Texas: CES + NJE + la regla de los 4 años</h2>
+        <div class="p-6 bg-slate-50 border-l-4 border-emerald-500 rounded-r-lg mb-6">
+          <p class="text-gray-700 leading-relaxed">
+            <strong>El trámite texano tiene tres candados que California no tiene:</strong> tu título lo evalúa una agencia privada (el CES) y no el Board; debes aprobar un examen extra de leyes del estado (el NJE) antes de tu ATT; y solo puedes presentar el NCLEX si trabajaste como enfermera en los últimos 4 años o te graduaste en los últimos 4 años.
+          </p>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Ninguno de los tres es un muro, pero los tres premian la planificación. El CES es un reloj: si lo pides demasiado temprano, puede vencer su año de vigencia antes de que completes el resto; si lo pides tarde, tu solicitud del Board (que también vale un año) se vence esperando. El NJE se prepara con la propia Nursing Practice Act que publica el Board, y la regla de los 4 años se revisa <em>antes</em> de pagar nada: si tu última práctica o tu graduación quedaron fuera de la ventana, Texas exige completar un programa de enfermería nuevo — un curso refresher no lo sustituye — y conviene saberlo antes de elegir estado.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          La contrapartida es un Board rápido y barato en su tramo final: $75 de solicitud con el NJE incluido (California cobra $750) y revisión del ATT en 15 días hábiles cuando el expediente está completo. En Texas, el trabajo está en llegar con el CES bien hecho.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Inglés: qué pide Texas y qué no</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Si tu programa de enfermería se impartió en español, Texas sí te exige un examen de inglés para la licencia — no es solo cosa del VisaScreen. La regla 217.4 del Board lo pide salvo que una parte sustancial de tu programa se haya impartido en inglés. La lista oficial vigente (actualizada el 1 de agosto de 2026) acepta cinco exámenes, con el speaking como la barra más alta en todos:
+        </p>
+        <div class="overflow-x-auto border border-gray-200 rounded-xl shadow-sm mb-4">
+          <table class="w-full text-left text-sm text-gray-700">
+            <thead class="bg-gray-100 font-bold text-gray-900 uppercase text-xs">
+              <tr><th class="px-6 py-3">Examen</th><th class="px-6 py-3">Puntajes mínimos (Texas BON)</th></tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr><td class="px-6 py-3 font-semibold">IELTS</td><td class="px-6 py-3">6.5 general · 7 en speaking</td></tr>
+              <tr><td class="px-6 py-3 font-semibold">TOEFL iBT</td><td class="px-6 py-3">4.5 general · 4.5 en speaking · 3.5 en reading, listening y writing (escala nueva 1–6)</td></tr>
+              <tr><td class="px-6 py-3 font-semibold">OET</td><td class="px-6 py-3">360 speaking · 340 reading · 350 writing · 320 listening</td></tr>
+              <tr><td class="px-6 py-3 font-semibold">PTE</td><td class="px-6 py-3">55 general · 76 en speaking · 62 en reading, writing y listening</td></tr>
+              <tr><td class="px-6 py-3 font-semibold">Michigan English Test (MET)</td><td class="px-6 py-3">58 general · 59 en speaking</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Desde el 1 de septiembre de 2026 el Board dejó de aceptar el TOEFL en papel y el TOEFL por computadora. Tu resultado debe enviarlo la entidad examinadora directamente al Board.
+        </p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>Para la licencia:</strong> el examen de arriba, solo si tu programa no fue en inglés. Es un requisito del propio Texas BON.</li>
+          <li><strong>Para la visa:</strong> si tu ruta es una visa de trabajo, sumas el <strong>VisaScreen</strong>, que tiene su propio requisito de inglés. Lo explicamos en <a href="/que-es-el-visascreen-costo-requisitos-pasos/" class="text-emerald-700 underline">qué es el VisaScreen</a>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Tiempos realistas y errores que alargan el proceso</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          El tramo del Board es corto y publicado: <strong>15 días hábiles</strong> para revisar tu ATT desde que llega el último documento, y 15 días hábiles para emitir la licencia tras tu aprobado. El reloj real de tu caso lo marca el CES: tu universidad y tu autoridad de licencia deben enviar documentos a la evaluadora, y esa recolección suele tomar semanas o meses. Piensa el proceso completo en meses, con el CES arrancando primero.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-2">Los errores que más lo alargan:</p>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2 leading-relaxed">
+          <li><strong>Pedir el CES sin mirar los relojes.</strong> El reporte vence al año y tu solicitud del Board también: hay que sincronizar ambos, no pedir cada papel cuando se te ocurre.</li>
+          <li><strong>Enviar tú misma los documentos.</strong> El CES, el resultado de inglés y las verificaciones deben llegar desde la institución que los emite; las copias de la solicitante se rechazan.</li>
+          <li><strong>Descubrir tarde la regla de los 4 años.</strong> Si ni trabajaste ni te graduaste en los últimos 4 años, Texas no te deja presentar el NCLEX hasta reeducarte. Se verifica el día uno, antes de pagar.</li>
+          <li><strong>Dejar vencer el ATT.</strong> Vale 75 días y no se prorroga: agenda tu NCLEX apenas lo recibas.</li>
+          <li><strong>Ordenar el reporte equivocado.</strong> Cada evaluadora tiene un nombre de reporte específico para Texas; pedir otro producto de la misma agencia no sirve y se paga dos veces.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Cómo te preparamos en Enfermera</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Texas premia a quien sincroniza bien sus dos relojes — el CES y la solicitud — y llega con el inglés en el puntaje correcto. Nuestro acompañamiento en español cubre el recorrido completo:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Gestión de tus documentos y homologación</h3>
+            <p class="text-sm text-gray-600">Te guiamos para ordenar el CES con la evaluadora y el reporte correctos, coordinar los envíos directos de tu universidad y tu autoridad de licencia, y cuidar las vigencias de un año de cada pieza.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Preparación NCLEX</h3>
+            <p class="text-sm text-gray-600">Estudio guiado en español e inglés con simulacros tipo CAT y formato NGN, para aprovechar la ventana de 75 días de tu ATT con práctica real.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Preparación de inglés</h3>
+            <p class="text-sm text-gray-600">Inglés orientado a los puntajes exactos que Texas pide — con el speaking como prioridad — y, si tu ruta lo requiere, al examen del VisaScreen.</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+            <h3 class="font-bold text-emerald-900 mb-2">Acompañamiento en cada paso</h3>
+            <p class="text-sm text-gray-600">Un plan con hitos claros desde tu evaluación hasta tu licencia, incluido el NJE, con un equipo que conoce el proceso texano y responde en tu idioma.</p>
+          </div>
+        </div>
+        <p class="text-gray-600 leading-relaxed mt-6">
+          Conoce el programa completo en <a href="/validar-enfermeria-en-usa/" class="text-emerald-700 underline">cómo validar tu enfermería en USA</a> y escucha a enfermeras latinas que ya recorrieron este camino en nuestras <a href="/entrevistas/" class="text-emerald-700 underline">entrevistas</a>. Y si Texas es tu meta salarial, mira también <a href="/salario-enfermera-texas/" class="text-emerald-700 underline">cuánto gana una enfermera en Texas</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Preguntas frecuentes</h2>
+        <div class="space-y-4">
+          {faqs.map((f) => (
+            <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+              <h3 class="font-bold text-gray-900 mb-2">{f.question}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{f.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="py-12 bg-emerald-900 text-white text-center">
+    <div class="max-w-screen-md mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-3">¿Texas es tu estado objetivo?</h2>
+      <p class="text-emerald-100 text-sm mb-6">En la sesión informativa gratuita de los miércoles revisamos tu caso frente a las reglas del Texas BON — CES, regla de los 4 años e inglés — y el recorrido completo hasta tu licencia.</p>
+      <a href="/sesion-informativa/?desde=texas" class="inline-block bg-white text-emerald-900 font-bold px-6 py-3 rounded-lg">Reservar sesión informativa</a>
+    </div>
+  </section>
+
+  <div class="max-w-screen-xl mx-auto px-4 my-8">
+    <div class="bg-slate-100 p-4 rounded-lg border border-slate-300 text-xs text-slate-700">
+      <span class="font-bold text-emerald-800 bg-emerald-100 px-2 py-1 rounded mr-2">Fuentes oficiales</span>
+      <a href="https://www.bon.texas.gov/" target="_blank" rel="noopener" class="underline">Texas Board of Nursing</a>
+      · <a href="https://www.bon.texas.gov/licensure_examination.asp.html" target="_blank" rel="noopener" class="underline">BON, licenciamiento por examen (paso 9)</a>
+      · <a href="https://www.bon.texas.gov/forms_fees.asp.html" target="_blank" rel="noopener" class="underline">BON, Schedule of Fees</a>
+      · <a href="https://www.bon.texas.gov/bon-ces.asp.html" target="_blank" rel="noopener" class="underline">BON, evaluadoras CES aprobadas</a>
+      · <a href="https://www.bon.texas.gov/approved-english-proficiency-exams.asp.html" target="_blank" rel="noopener" class="underline">BON, exámenes de inglés aprobados</a>
+      · <a href="https://bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/nursing-projections-factsheet.pdf" target="_blank" rel="noopener" class="underline">HRSA, Nurse Workforce Projections 2024–2039</a>
+      · <a href="https://www.bls.gov/oes/2025/may/oes291141.htm" target="_blank" rel="noopener" class="underline">BLS OEWS mayo 2025</a>
+      · <a href="https://www.ncsbn.org/exams/application-registration/fees-and-payment.page" target="_blank" rel="noopener" class="underline">NCSBN, tarifas</a>
+    </div>
+  </div>
+</BaseLayout>
