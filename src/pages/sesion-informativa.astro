@@ -53,7 +53,7 @@ const calendlyUrl = "https://calendly.com/enfermeraenestadosunidos/homologacion-
           <div id="calendly-skeleton" class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-slate-50 px-6 text-center">
             <div class="h-10 w-10 animate-pulse rounded-full bg-emerald-200"></div>
             <p class="text-sm font-semibold text-[#2C3E50]">Cargando horarios disponibles…</p>
-            <p class="text-xs text-slate-500">Si tarda, <a id="calendly-fallback-link" class="font-bold text-emerald-700 underline" href="https://calendly.com/enfermeraenestadosunidos/homologacion-enfermeria-reunion-informativa" target="_blank" rel="noopener noreferrer">abre el calendario en una pestaña nueva</a>.</p>
+            <p class="text-xs text-slate-500">Si tarda, <a id="calendly-fallback-link" class="font-bold text-emerald-700 underline" href="https://calendly.com/enfermeraenestadosunidos/homologacion-enfermeria-reunion-informativa?utm_source=web&utm_medium=fallback&utm_campaign=sesion_informativa" target="_blank" rel="noopener noreferrer">abre el calendario en una pestaña nueva</a>.</p>
           </div>
         </div>
         <div id="booking-success" class="hidden px-6 py-8 text-center"></div>
@@ -72,7 +72,7 @@ const calendlyUrl = "https://calendly.com/enfermeraenestadosunidos/homologacion-
             <p class="mt-1 text-sm text-emerald-900/80 leading-relaxed">Si te queda claro el camino y quieres aterrizar tu caso (pago completo, cuotas o plan), escríbenos y te respondemos por ahí.</p>
             <a href="https://api.whatsapp.com/message/5AAZF6ERAKBYH1?autoload=1&app_absent=0" target="_blank" rel="noopener noreferrer" onclick="if(window.gtag){window.gtag('event','whatsapp_click',{event_category:'Contacto',event_label:'Sesión informativa confirmada'});}" class="mt-3 inline-block rounded-lg bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-emerald-500">Escríbenos por WhatsApp</a>
             <p class="mt-2 text-xs text-emerald-900/70">Respondemos de lunes a viernes, de 9 a. m. a 4 p. m. (hora del Este, EE.UU.). Si escribes en fin de semana o fuera de ese horario, te contestamos el siguiente día hábil.</p>
-            <p class="mt-3 text-xs text-emerald-900/70">¿Prefieres una llamada? <a href="https://calendly.com/enfermeraenestadosunidos/resolucion-de-dudas" target="_blank" rel="noopener noreferrer" class="font-semibold underline">Agenda tu llamada 1:1</a></p>
+            <p class="mt-3 text-xs text-emerald-900/70">¿Prefieres una llamada? <a href="https://calendly.com/enfermeraenestadosunidos/resolucion-de-dudas?utm_source=web&utm_medium=cta&utm_campaign=llamada_dudas" target="_blank" rel="noopener noreferrer" class="font-semibold underline">Agenda tu llamada 1:1</a></p>
           </div>
         </template>
       </div>
@@ -130,6 +130,22 @@ const calendlyUrl = "https://calendly.com/enfermeraenestadosunidos/homologacion-
     (function () {
       var CALENDLY_URL = 'https://calendly.com/enfermeraenestadosunidos/homologacion-enfermeria-reunion-informativa';
       var loaded = false;
+
+      // El enlace de respaldo hereda la misma atribución (eeeu_attr) que recibe el widget,
+      // para que reservar en pestaña nueva no pierda el origen de la visita.
+      function decorateFallbackLink() {
+        var link = document.getElementById('calendly-fallback-link');
+        if (!link) return;
+        var attr = {};
+        try { attr = JSON.parse(localStorage.getItem('eeeu_attr') || '{}'); } catch (e) {}
+        var qs = [];
+        if (attr.utm_source) qs.push('utm_source=' + encodeURIComponent(attr.utm_source));
+        if (attr.utm_medium) qs.push('utm_medium=' + encodeURIComponent(attr.utm_medium));
+        if (attr.utm_campaign) qs.push('utm_campaign=' + encodeURIComponent(attr.utm_campaign));
+        if (attr.utm_content) qs.push('utm_content=' + encodeURIComponent(attr.utm_content));
+        if (attr.utm_term) qs.push('utm_term=' + encodeURIComponent(attr.utm_term));
+        if (qs.length) link.href = CALENDLY_URL + '?' + qs.join('&');
+      }
 
       function loadCalendly() {
         if (loaded) return;
@@ -209,8 +225,9 @@ const calendlyUrl = "https://calendly.com/enfermeraenestadosunidos/homologacion-
       }
 
       if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', arm);
+        document.addEventListener('DOMContentLoaded', function () { decorateFallbackLink(); arm(); });
       } else {
+        decorateFallbackLink();
         arm();
       }
 
