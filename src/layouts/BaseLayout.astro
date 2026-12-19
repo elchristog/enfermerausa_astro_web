@@ -92,6 +92,10 @@ const { title, description, canonical, type, faqs, datePublished, ogImage, autho
               else if (/(^|\.)bing\.com$/.test(ref)) { src = 'bing'; med = 'organic'; }
               else if (/(^|\.)(duckduckgo\.com|search\.yahoo\.com|ecosia\.org|yandex\.com)$/.test(ref)) { src = ref.replace(/^search\./, '').split('.')[0]; med = 'organic'; }
               localStorage.setItem('eeeu_attr', JSON.stringify({ utm_source: src, utm_medium: med, t: Date.now() }));
+            } else {
+              // Sin UTM, sin click-id y sin referrer externo: se marca como directo
+              // para que el origen quede registrado en vez de vacío.
+              localStorage.setItem('eeeu_attr', JSON.stringify({ utm_source: 'directo', utm_medium: 'sin_referrer', t: Date.now() }));
             }
           }
         } catch (e) {}
