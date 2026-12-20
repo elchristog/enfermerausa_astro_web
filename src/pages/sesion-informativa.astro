@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import TrustpilotRating from "@/components/TrustpilotRating.astro";
+import Experiments from "@/components/Experiments.astro";
 
 const title = "Sesión Informativa Gratuita para Enfermeras | Enfermera USA";
 const description = "Reserva tu lugar en la sesión gratuita y conoce el camino de homologación, NCLEX, empleo y visa para ejercer enfermería en Estados Unidos.";
@@ -9,11 +10,23 @@ const calendlyUrl = "https://calendly.com/enfermeraenestadosunidos/homologacion-
 ---
 
 <BaseLayout title={title} description={description} canonical={canonical} type="service" rating={true}>
+  <Experiments experiments={["sesion-titular-01"]} />
   <section class="bg-slate-50 py-10 md:py-14">
     <div class="mx-auto max-w-5xl px-4 md:px-8">
       <div class="mx-auto max-w-3xl text-center">
         <p class="mb-3 text-sm font-bold uppercase tracking-wide text-[#CC3700]">Sesión gratuita en vivo · 60 minutos</p>
-        <h1 class="text-3xl font-extrabold tracking-tight text-[#2C3E50] md:text-5xl">Tu ruta para ejercer enfermería en Estados Unidos</h1>
+        <h1 id="exp-titular" class="text-3xl font-extrabold tracking-tight text-[#2C3E50] md:text-5xl">Tu ruta para ejercer enfermería en Estados Unidos</h1>
+        <script is:inline>
+          // Experimento sesion-titular-01: la variante B nombra la oferta en el titular.
+          (function () {
+            try {
+              if ((window.__eeeuExp || {})['sesion-titular-01'] === 'B') {
+                var h = document.getElementById('exp-titular');
+                if (h) h.textContent = 'Sesión gratuita en vivo: el paso a paso para ejercer enfermería en Estados Unidos';
+              }
+            } catch (e) {}
+          })();
+        </script>
         <p class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">En una hora saldrás con el mapa claro: homologación, NCLEX, empleo y visa. Solo para licenciados en enfermería. Elige tu horario abajo.</p>
         <div class="mx-auto mt-6 grid max-w-2xl gap-3 text-left sm:grid-cols-3">
           <div class="rounded-xl border border-slate-200 bg-white px-4 py-3">
