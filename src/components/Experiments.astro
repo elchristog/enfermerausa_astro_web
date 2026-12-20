@@ -1,0 +1,66 @@
+---
+// Infraestructura ligera de pruebas A/B (vanilla, sin librerías ni servicios externos).
+// Solo se importa en páginas con un experimento activo: en las demás no carga nada.
+//
+// Uso en una página:
+//   <Experiments experiments={["mi-experimento-01"]} />
+// colocado al inicio del contenido, y justo después del elemento a probar un
+// script inline que lee window.__eeeuExp["mi-experimento-01"] y aplica la variante.
+//
+// Qué hace por cada experimento:
+// - Asigna variante A/B al 50% una sola vez y la persiste en localStorage con la
+//   clave eeeu_exp_<experimentId>: el visitante siempre ve la misma variante.
+// - Expone la variante en window.__eeeuExp y en <html data-exp-<experimentId>="A|B">.
+// - Reporta a GA4 el evento experiment_exposure (experiment_id, variant) y fija la
+//   variante como user property exp_<experimentId> (en snake_case) para poder
+//   segmentar las conversiones (p. ej. generate_lead) por variante.
+interface Props {
+  experiments: string[];
+}
+const { experiments } = Astro.props;
+---
+
+<script is:inline define:vars={{ experiments }}>
+  (function () {
+    var assigned = {};
+    var userProps = {};
+    experiments.forEach(function (id) {
+      var key = 'eeeu_exp_' + id;
+      var variant = null;
+      try { variant = localStorage.getItem(key); } catch (e) {}
+      if (variant !== 'A' && variant !== 'B') {
+        variant = Math.random() < 0.5 ? 'A' : 'B';
+        try { localStorage.setItem(key, variant); } catch (e) {}
+      }
+      assigned[id] = variant;
+      document.documentElement.setAttribute('data-exp-' + id, variant);
+      userProps['exp_' + id.replace(/[^a-zA-Z0-9]/g, '_')] = variant;
+    });
+    window.__eeeuExp = Object.assign(window.__eeeuExp || {}, assigned);
+
+    // GA4 se carga de forma diferida en BaseLayout (tras load + idle):
+    // esperamos a que window.gtag exista antes de enviar, una sola vez.
+    var sent = false;
+    function send() {
+      if (sent || typeof window.gtag !== 'function') return;
+      sent = true;
+      window.gtag('set', 'user_properties', userProps);
+      experiments.forEach(function (id) {
+        window.gtag('event', 'experiment_exposure', {
+          experiment_id: id,
+          variant: assigned[id]
+        });
+      });
+    }
+    send();
+    if (!sent) {
+      var tries = 0;
+      var t = setInterval(function () {
+        tries += 1;
+        send();
+        if (sent || tries > 40) clearInterval(t);
+      }, 300);
+      window.addEventListener('load', send);
+    }
+  })();
+</script>
